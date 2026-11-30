@@ -43,12 +43,12 @@
     },
     {
       "month": "November",
-      "total_sales": 75465
+      "total_sales": 78503
     }
   ],
   "monthly_target": 60000,
-  "year_total_sales": 805420,
-  "average_monthly_sales": 73220,
-  "year_daily_average": 2419,
-  "last_updated": "30 November 2026, 9:00 AM IST"
+  "year_total_sales": 808458,
+  "average_monthly_sales": 73496,
+  "year_daily_average": 2428,
+  "last_updated": "30 November 2026, 10:00 AM IST"
 }
