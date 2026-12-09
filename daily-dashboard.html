@@ -1919,13 +1919,7 @@
             toggle.setAttribute('aria-label', rotation.isPlaying ? 'Pause rotation' : 'Play rotation');
             document.getElementById('rotation-toggle-text').textContent = rotation.isPlaying ? 'Pause' : 'Play';
 
-            let note = '';
-            if (!rotation.isPlaying) {
-                note = 'Rotation paused';
-            } else if (rotation.isUserActive) {
-                note = 'Paused while you use the dashboard - move the mouse away to resume';
-            }
-            document.getElementById('rotation-note').textContent = note;
+            document.getElementById('rotation-note').textContent = rotation.isPlaying ? '' : 'Rotation paused';
         }
 
         /**
