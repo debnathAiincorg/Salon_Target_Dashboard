@@ -1,6 +1,6 @@
 {
- "last_updated": "9 December 2026, 5:00 PM IST",
- "checked_at": "2026-12-09T11:30:15Z",
+ "last_updated": "9 December 2026, 6:00 PM IST",
+ "checked_at": "2026-12-09T12:30:15Z",
  "today": "2026-12-09",
  "yesterday": "2026-12-08",
  "group": {
@@ -224,7 +224,7 @@
     "backlog_to_sprint": 0,
     "to_other_sprint": 1,
     "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 0,
+    "moved_same_sprint": 1,
     "moved_other_sprint": 0,
     "pct": 100
    },
@@ -245,27 +245,27 @@
    {
     "id": "6",
     "name": "Pradip Ray",
-    "completed": 14,
-    "planned": 14,
+    "completed": 15,
+    "planned": 15,
     "carried_in": 0,
     "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 2,
     "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 11,
+    "moved_same_sprint": 16,
     "moved_other_sprint": 2,
     "pct": 100
    }
   ],
   "team": {
-   "completed": 58,
-   "planned": 58,
+   "completed": 59,
+   "planned": 59,
    "carried_in": 0,
    "carried_out": 0,
    "backlog_to_sprint": 0,
    "to_other_sprint": 4,
    "prev_sprint_incomplete": 0,
-   "moved_same_sprint": 23,
+   "moved_same_sprint": 29,
    "moved_other_sprint": 4,
    "pct": 100
   }
