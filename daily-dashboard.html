@@ -2050,6 +2050,40 @@
                     }
                 }
             }, AUTO_REFRESH_INTERVAL_MS);
+
+            watchForNewVersion();
+        }
+
+        /**
+         * Reload the page when a new version of it has been published (a commit and push), so a
+         * screen left running all day picks up changes on its own. The page's own file is checked
+         * every few minutes; the reload waits until nobody is using the dashboard.
+         */
+        const VERSION_CHECK_INTERVAL_MS = 5 * 60 * 1000;  // 5 minutes
+        async function fetchOwnPage() {
+            try {
+                const url = location.origin + location.pathname + '?v=' + Date.now();
+                const response = await fetch(url, { cache: 'no-store' });
+                return response.ok ? await response.text() : null;
+            } catch (e) {
+                return null;  // Offline or a network hiccup: try again next time
+            }
+        }
+        async function watchForNewVersion() {
+            let loadedVersion = await fetchOwnPage();
+            let newVersionReady = false;
+            setInterval(async () => {
+                if (!newVersionReady) {
+                    const current = await fetchOwnPage();
+                    if (current === null) return;
+                    if (loadedVersion === null) { loadedVersion = current; return; }
+                    newVersionReady = current !== loadedVersion;
+                }
+                if (newVersionReady && !rotation.isUserActive) {
+                    console.log('A new version of the dashboard was published, reloading...');
+                    location.reload();
+                }
+            }, VERSION_CHECK_INTERVAL_MS);
         }
 
         // Start when DOM is ready
