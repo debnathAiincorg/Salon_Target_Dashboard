@@ -1,12 +1,12 @@
 {
- "last_updated": "9 December 2026, 7:00 PM IST",
- "checked_at": "2026-12-09T17:30:18Z",
- "today": "2026-12-09",
- "yesterday": "2026-12-08",
+ "last_updated": "10 December 2026, 12:00 AM IST",
+ "checked_at": "2026-12-09T18:30:26Z",
+ "today": "2026-12-10",
+ "yesterday": "2026-12-09",
  "group": {
-  "label": "Yesterday (8 Dec)",
-  "start": "2026-12-08",
-  "end": "2026-12-08",
+  "label": "Yesterday (9 Dec)",
+  "start": "2026-12-09",
+  "end": "2026-12-09",
   "rows": [
    {
     "id": "2",
@@ -25,48 +25,34 @@
    {
     "id": "1",
     "name": "Debnath Paul",
-    "completed": 0,
-    "planned": 0,
+    "completed": 12,
+    "planned": 12,
     "carried_in": 0,
     "carried_out": 0,
     "backlog_to_sprint": 0,
-    "to_other_sprint": 0,
+    "to_other_sprint": 1,
     "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 0,
-    "moved_other_sprint": 0,
-    "pct": null
+    "moved_same_sprint": 13,
+    "moved_other_sprint": 2,
+    "pct": 100
    },
    {
     "id": "4",
     "name": "Debrup Mondal",
-    "completed": 0,
-    "planned": 0,
+    "completed": 1,
+    "planned": 1,
     "carried_in": 0,
     "carried_out": 0,
     "backlog_to_sprint": 0,
-    "to_other_sprint": 0,
+    "to_other_sprint": 1,
     "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 0,
+    "moved_same_sprint": 1,
     "moved_other_sprint": 0,
-    "pct": null
+    "pct": 100
    },
    {
     "id": "5",
     "name": "Madhuparna Naskar",
-    "completed": 0,
-    "planned": 0,
-    "carried_in": 0,
-    "carried_out": 0,
-    "backlog_to_sprint": 0,
-    "to_other_sprint": 0,
-    "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 0,
-    "moved_other_sprint": 0,
-    "pct": null
-   },
-   {
-    "id": "6",
-    "name": "Pradip Ray",
     "completed": 2,
     "planned": 2,
     "carried_in": 0,
@@ -77,18 +63,32 @@
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
     "pct": 100
+   },
+   {
+    "id": "6",
+    "name": "Pradip Ray",
+    "completed": 2,
+    "planned": 2,
+    "carried_in": 0,
+    "carried_out": 0,
+    "backlog_to_sprint": 0,
+    "to_other_sprint": 2,
+    "prev_sprint_incomplete": 0,
+    "moved_same_sprint": 16,
+    "moved_other_sprint": 2,
+    "pct": 100
    }
   ],
   "team": {
-   "completed": 2,
-   "planned": 2,
+   "completed": 17,
+   "planned": 17,
    "carried_in": 0,
    "carried_out": 0,
    "backlog_to_sprint": 0,
-   "to_other_sprint": 0,
+   "to_other_sprint": 4,
    "prev_sprint_incomplete": 0,
-   "moved_same_sprint": 0,
-   "moved_other_sprint": 0,
+   "moved_same_sprint": 30,
+   "moved_other_sprint": 4,
    "pct": 100
   }
  },
@@ -184,7 +184,7 @@
  "month": {
   "label": "December 2026 so far",
   "start": "2026-12-01",
-  "end": "2026-12-09",
+  "end": "2026-12-10",
   "rows": [
    {
     "id": "2",
@@ -378,12 +378,6 @@
    "done_tasks": [],
    "last7": [
     {
-     "date": "2026-12-02",
-     "label": "2 Dec",
-     "completed": 0,
-     "planned": 0
-    },
-    {
      "date": "2026-12-03",
      "label": "3 Dec",
      "completed": 0,
@@ -416,6 +410,12 @@
     {
      "date": "2026-12-08",
      "label": "8 Dec",
+     "completed": 0,
+     "planned": 0
+    },
+    {
+     "date": "2026-12-09",
+     "label": "9 Dec",
      "completed": 0,
      "planned": 0
     }
@@ -425,25 +425,68 @@
    "id": "1",
    "name": "Debnath Paul",
    "yesterday": {
-    "completed": 0,
-    "planned": 0,
+    "completed": 12,
+    "planned": 12,
     "carried_in": 0,
     "carried_out": 0,
     "backlog_to_sprint": 0,
-    "to_other_sprint": 0,
+    "to_other_sprint": 1,
     "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 0,
-    "moved_other_sprint": 0,
-    "pct": null
+    "moved_same_sprint": 13,
+    "moved_other_sprint": 2,
+    "pct": 100
    },
-   "done_tasks": [],
-   "last7": [
+   "done_tasks": [
     {
-     "date": "2026-12-02",
-     "label": "2 Dec",
-     "completed": 0,
-     "planned": 0
+     "key": "AD-9986",
+     "title": "Mobile sprint filters should also get updated.means in the small screen everything should same project understand means pri should wark 100% same in the small screen, like how pri work in big screen"
     },
+    {
+     "key": "AD-9940",
+     "title": "Pri app closing repeatedly."
+    },
+    {
+     "key": "AD-9950",
+     "title": "profile dps show properly even when a sub task is assign not just only assign and unassign"
+    },
+    {
+     "key": "AD-10043",
+     "title": "Control A and other keyboard shortcuts within a task aren't working."
+    },
+    {
+     "key": "AD-10001",
+     "title": "For keyboard shortcuts, only the dedicated menu should open, not the entire Edit menu."
+    },
+    {
+     "key": "AD-10008",
+     "title": "divide Section line should also be able to be selected by keyboard arrow buttons."
+    },
+    {
+     "key": "AD-9977",
+     "title": "for creating new task if click Shift +( + button) then task will automatically same and new task add page open means same a came as create next task button work this is a shortcut key of create next task button , for main and sub task"
+    },
+    {
+     "key": "AD-9953",
+     "title": "Automatically select the next task whenever any action is taken, means suppose there is a task A present in the top (not only top it should be present in any where ) and if i do any action on this A means may be delete or may be move to anywhere with button or any kind of action then next task should Automatically select     for main and sub task"
+    },
+    {
+     "key": "AD-9952",
+     "title": "s for schedule , sp for sprint"
+    },
+    {
+     "key": "AD-9942",
+     "title": "Shift arrow keys should multi-select."
+    },
+    {
+     "key": "AD-9905",
+     "title": "C for current day, first task selection not Checkmark"
+    },
+    {
+     "key": "AD-9933",
+     "title": "Right-click, move to the following day."
+    }
+   ],
+   "last7": [
     {
      "date": "2026-12-03",
      "label": "3 Dec",
@@ -479,6 +522,12 @@
      "label": "8 Dec",
      "completed": 0,
      "planned": 0
+    },
+    {
+     "date": "2026-12-09",
+     "label": "9 Dec",
+     "completed": 12,
+     "planned": 12
     }
    ]
   },
@@ -486,25 +535,24 @@
    "id": "4",
    "name": "Debrup Mondal",
    "yesterday": {
-    "completed": 0,
-    "planned": 0,
+    "completed": 1,
+    "planned": 1,
     "carried_in": 0,
     "carried_out": 0,
     "backlog_to_sprint": 0,
-    "to_other_sprint": 0,
+    "to_other_sprint": 1,
     "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 0,
+    "moved_same_sprint": 1,
     "moved_other_sprint": 0,
-    "pct": null
+    "pct": 100
    },
-   "done_tasks": [],
-   "last7": [
+   "done_tasks": [
     {
-     "date": "2026-12-02",
-     "label": "2 Dec",
-     "completed": 8,
-     "planned": 8
-    },
+     "key": "AD-9281",
+     "title": "Stand pump check and proper packaging"
+    }
+   ],
+   "last7": [
     {
      "date": "2026-12-03",
      "label": "3 Dec",
@@ -540,73 +588,18 @@
      "label": "8 Dec",
      "completed": 0,
      "planned": 0
+    },
+    {
+     "date": "2026-12-09",
+     "label": "9 Dec",
+     "completed": 1,
+     "planned": 1
     }
    ]
   },
   {
    "id": "5",
    "name": "Madhuparna Naskar",
-   "yesterday": {
-    "completed": 0,
-    "planned": 0,
-    "carried_in": 0,
-    "carried_out": 0,
-    "backlog_to_sprint": 0,
-    "to_other_sprint": 0,
-    "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 0,
-    "moved_other_sprint": 0,
-    "pct": null
-   },
-   "done_tasks": [],
-   "last7": [
-    {
-     "date": "2026-12-02",
-     "label": "2 Dec",
-     "completed": 0,
-     "planned": 0
-    },
-    {
-     "date": "2026-12-03",
-     "label": "3 Dec",
-     "completed": 0,
-     "planned": 0
-    },
-    {
-     "date": "2026-12-04",
-     "label": "4 Dec",
-     "completed": 0,
-     "planned": 0
-    },
-    {
-     "date": "2026-12-05",
-     "label": "5 Dec",
-     "completed": 0,
-     "planned": 0
-    },
-    {
-     "date": "2026-12-06",
-     "label": "6 Dec",
-     "completed": 0,
-     "planned": 0
-    },
-    {
-     "date": "2026-12-07",
-     "label": "7 Dec",
-     "completed": 0,
-     "planned": 0
-    },
-    {
-     "date": "2026-12-08",
-     "label": "8 Dec",
-     "completed": 0,
-     "planned": 0
-    }
-   ]
-  },
-  {
-   "id": "6",
-   "name": "Pradip Ray",
    "yesterday": {
     "completed": 2,
     "planned": 2,
@@ -621,21 +614,85 @@
    },
    "done_tasks": [
     {
-     "key": "AD-9956",
-     "title": "SSM business WhatsApp"
+     "key": "AD-10163",
+     "title": "abb"
     },
     {
-     "key": "AD-9508",
-     "title": "electrical work"
+     "key": "AD-10007",
+     "title": "abcd"
     }
    ],
    "last7": [
     {
-     "date": "2026-12-02",
-     "label": "2 Dec",
-     "completed": 1,
-     "planned": 1
+     "date": "2026-12-03",
+     "label": "3 Dec",
+     "completed": 0,
+     "planned": 0
     },
+    {
+     "date": "2026-12-04",
+     "label": "4 Dec",
+     "completed": 0,
+     "planned": 0
+    },
+    {
+     "date": "2026-12-05",
+     "label": "5 Dec",
+     "completed": 0,
+     "planned": 0
+    },
+    {
+     "date": "2026-12-06",
+     "label": "6 Dec",
+     "completed": 0,
+     "planned": 0
+    },
+    {
+     "date": "2026-12-07",
+     "label": "7 Dec",
+     "completed": 0,
+     "planned": 0
+    },
+    {
+     "date": "2026-12-08",
+     "label": "8 Dec",
+     "completed": 0,
+     "planned": 0
+    },
+    {
+     "date": "2026-12-09",
+     "label": "9 Dec",
+     "completed": 2,
+     "planned": 2
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "name": "Pradip Ray",
+   "yesterday": {
+    "completed": 2,
+    "planned": 2,
+    "carried_in": 0,
+    "carried_out": 0,
+    "backlog_to_sprint": 0,
+    "to_other_sprint": 2,
+    "prev_sprint_incomplete": 0,
+    "moved_same_sprint": 16,
+    "moved_other_sprint": 2,
+    "pct": 100
+   },
+   "done_tasks": [
+    {
+     "key": "AD-10151",
+     "title": "Rajkumar Payment"
+    },
+    {
+     "key": "AD-9794",
+     "title": "collect luggage from Intuitive through delivery portal"
+    }
+   ],
+   "last7": [
     {
      "date": "2026-12-03",
      "label": "3 Dec",
@@ -669,6 +726,12 @@
     {
      "date": "2026-12-08",
      "label": "8 Dec",
+     "completed": 2,
+     "planned": 2
+    },
+    {
+     "date": "2026-12-09",
+     "label": "9 Dec",
      "completed": 2,
      "planned": 2
     }
