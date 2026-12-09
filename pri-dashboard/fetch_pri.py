@@ -13,6 +13,7 @@ Run:  python fetch_pri.py
 import json
 import os
 import sys
+import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -117,14 +118,30 @@ def main():
     start = min(today.replace(day=1), today - timedelta(days=today.weekday() + 7), today - timedelta(days=8))
     # the last closed sprint can start earlier: ask for as much as PRI gives
     start = max(start - timedelta(days=45), today - timedelta(days=MAX_DAYS - 1))
-    response = requests.get(f"{url}/api/reports/assessment", params={"start": str(start), "end": str(today)},
-                            headers={"Authorization": f"Bearer {token}",
-                                     "User-Agent": "SalonTargetDashboard/1.0 (PRI assessment)"},
-                            timeout=REQUEST_TIMEOUT_SECONDS)
+    if not url.startswith("https://"):
+        sys.exit("PRI_API_URL must be PRI's address starting with https:// (e.g. https://pri.aiincorg.com).")
+    # PRI restarts for a minute or two when a new version is deployed: try a few times before giving up
+    response, problem = None, None
+    for attempt in range(1, 5):
+        try:
+            response = requests.get(f"{url}/api/reports/assessment", params={"start": str(start), "end": str(today)},
+                                    headers={"Authorization": f"Bearer {token}",
+                                             "User-Agent": "SalonTargetDashboard/1.0 (PRI assessment)"},
+                                    timeout=REQUEST_TIMEOUT_SECONDS)
+            if response.status_code < 500:
+                break
+            problem = f"PRI answered {response.status_code}"
+        except requests.RequestException as e:
+            problem = f"could not reach PRI ({e.__class__.__name__}: {e})"
+        print(f"Attempt {attempt}: {problem}; trying again in {30 * attempt} s")
+        time.sleep(30 * attempt)
+    else:
+        sys.exit(f"PRI could not be read: {problem}")
     if response.status_code in (401, 403):
         sys.exit(f"PRI refused the token ({response.status_code}): it must belong to a manager or admin and not be "
                  "revoked.")
-    response.raise_for_status()
+    if response.status_code != 200:
+        sys.exit(f"PRI answered {response.status_code}: {response.text[:300]}")
     data = build(response.json(), today)
 
     saved = json.loads(OUTPUT_FILE.read_text(encoding="utf-8")) if OUTPUT_FILE.exists() else {}
