@@ -1,0 +1,63 @@
+# PRI assessment pages (data in pri-dashboard/pri-data.json).
+#
+# Runs whenever Power Automate starts the Salon update (every hour), every hour as a backup, or with the
+# "Run workflow" button. fetch_pri.py reads PRI's assessment report (each employee's completed tasks and moves,
+# per India day) with the secrets PRI_API_URL (e.g. https://pri.example.com) and PRI_API_TOKEN (a PRI API token of
+# a manager or admin: PRI -> Profile -> API tokens). The data file is committed; GitHub Pages republishes the site.
+
+name: Update PRI Assessment
+
+on:
+  repository_dispatch:
+    types: [update-dashboard]
+  schedule:
+    - cron: "37 * * * *"   # every hour, at minute 37
+  workflow_dispatch:
+
+concurrency:
+  group: pri-dashboard
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    working-directory: pri-dashboard
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Fetch the PRI assessment
+        env:
+          PRI_API_URL: ${{ secrets.PRI_API_URL }}
+          PRI_API_TOKEN: ${{ secrets.PRI_API_TOKEN }}
+        run: python fetch_pri.py
+
+      - name: Commit and push the data file
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          [ -f pri-data.json ] || { echo "No PRI data yet (secrets missing?)"; exit 0; }
+          git add pri-data.json
+          if git diff --cached --quiet; then
+            echo "No change to the PRI data, skipping commit"
+            exit 0
+          fi
+          git commit -m "chore: update PRI assessment data via GitHub Actions"
+          # The Salon, Claude API and Gold workflows push to the same branch: pull their commits first
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((attempt * 10))
+          done
+          echo "Could not push after 5 attempts" && exit 1

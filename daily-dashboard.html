@@ -265,6 +265,148 @@
             border-left-color: #d4a017;  /* gold */
         }
 
+        .chart-card[data-group="PRI"] {
+            background-color: #f7f3ff;  /* light purple */
+            border-color: #ddd0fa;
+        }
+
+        .chart-card[data-group="PRI"] .kpi-card {
+            background-color: #fff;
+            border-color: #ddd0fa;
+            border-left-color: #7c5cd6;  /* purple */
+        }
+
+        /* PRI assessment: one row per employee */
+        .pri-body {
+            flex: 1;
+            min-height: 0;
+            overflow: hidden;
+            margin-top: 6px;
+        }
+
+        .pri-table {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+            font-variant-numeric: tabular-nums;
+            background: #fff;
+        }
+
+        .pri-table th {
+            font-size: 0.72em;
+            font-weight: 600;
+            color: #555;
+            text-align: center;
+            padding: 0.35em 0.3em;
+            border-bottom: 2px solid #ddd0fa;
+            line-height: 1.15;
+        }
+
+        .pri-table td {
+            text-align: center;
+            padding: 0.3em 0.3em;
+            border-bottom: 1px solid #eee8fb;
+        }
+
+        .pri-table th:first-child, .pri-table td:first-child {
+            text-align: left;
+            width: 18%;
+            font-weight: 600;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            padding-left: 0.6em;
+        }
+
+        .pri-table tr.pri-team td {
+            font-weight: 700;
+            background: #f3eeff;
+        }
+
+        .pri-table td.zero {
+            color: #bbb;
+        }
+
+        .pri-pct {
+            position: relative;
+            height: 1.3em;
+            background: #f0ebfb;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .pri-pct > i {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            border-radius: 4px;
+        }
+
+        .pri-pct > b {
+            position: relative;
+            font-size: 0.85em;
+            line-height: 1.3em;
+        }
+
+        .pri-individual {
+            flex: 1;
+            min-height: 0;
+            display: grid;
+            grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+            gap: 16px;
+            margin-top: 6px;
+        }
+
+        .pri-tasks {
+            background: #fff;
+            border: 1px solid #ddd0fa;
+            border-radius: 8px;
+            padding: 10px 14px;
+            overflow: hidden;
+        }
+
+        .pri-tasks h3 {
+            font-size: 16px;
+            margin: 0 0 6px;
+            color: #4a3a86;
+        }
+
+        .pri-tasks ol {
+            margin: 0;
+            padding-left: 1.4em;
+            font-size: 15px;
+            line-height: 1.45;
+        }
+
+        .pri-tasks .pri-key {
+            color: #7c5cd6;
+            font-weight: 600;
+            margin-right: 6px;
+        }
+
+        .pri-empty {
+            color: #888;
+            font-size: 15px;
+        }
+
+        /* Phones: the table scrolls sideways; the Individual page stacks its list above its chart */
+        @media (max-width: 700px) {
+            .pri-body {
+                overflow: auto;
+            }
+
+            .pri-table {
+                min-width: 760px;
+            }
+
+            .pri-individual {
+                grid-template-columns: minmax(0, 1fr);
+                grid-template-rows: auto minmax(220px, 1fr);
+                overflow: auto;
+            }
+        }
+
         .chart-card.embed-card {
             margin: calc(-1 * var(--main-pad-y)) calc(-1 * var(--main-pad-x));
             padding: 0;
@@ -679,6 +821,51 @@
             </div>
             <div class="gold-note">Tanishq gold rate in &#8377; per gram, from Tanishq&#8217;s own rate table (Mia by Tanishq). Solid dot: Tanishq&#8217;s rate that day. Hollow dot: no rate for that day, last known rate shown.</div>
         </section>
+        <section class="chart-card" data-group="PRI" data-slide-name="Group" aria-hidden="true">
+            <div class="chart-header">
+                <div class="chart-stats" id="pri-group-stats"></div>
+                <div class="chart-title" id="pri-group-title">PRI Group</div>
+            </div>
+            <div class="pri-body" id="pri-group-table"></div>
+            <div class="gold-note" id="pri-group-note"></div>
+        </section>
+        <section class="chart-card" data-group="PRI" data-slide-name="Individual" aria-hidden="true">
+            <div class="chart-header">
+                <div class="chart-stats" id="pri-ind-stats"></div>
+                <div class="chart-title" id="pri-ind-title">PRI Individual</div>
+            </div>
+            <div class="pri-individual">
+                <div class="pri-tasks" id="pri-ind-tasks"></div>
+                <div class="chart-container">
+                    <canvas id="pri-ind-chart"></canvas>
+                </div>
+            </div>
+            <div class="gold-note">Each visit shows the next employee. Bars: tasks completed and planned on each of the last 7 days.</div>
+        </section>
+        <section class="chart-card" data-group="PRI" data-slide-name="Week" aria-hidden="true">
+            <div class="chart-header">
+                <div class="chart-stats" id="pri-week-stats"></div>
+                <div class="chart-title" id="pri-week-title">PRI Week</div>
+            </div>
+            <div class="pri-body" id="pri-week-table"></div>
+            <div class="gold-note" id="pri-week-note"></div>
+        </section>
+        <section class="chart-card" data-group="PRI" data-slide-name="Sprint" aria-hidden="true">
+            <div class="chart-header">
+                <div class="chart-stats" id="pri-sprint-stats"></div>
+                <div class="chart-title" id="pri-sprint-title">PRI Sprint</div>
+            </div>
+            <div class="pri-body" id="pri-sprint-table"></div>
+            <div class="gold-note" id="pri-sprint-note"></div>
+        </section>
+        <section class="chart-card" data-group="PRI" data-slide-name="Month" aria-hidden="true">
+            <div class="chart-header">
+                <div class="chart-stats" id="pri-month-stats"></div>
+                <div class="chart-title" id="pri-month-title">PRI Month</div>
+            </div>
+            <div class="pri-body" id="pri-month-table"></div>
+            <div class="gold-note" id="pri-month-note"></div>
+        </section>
     </main>
 
     <footer class="statusbar">
@@ -699,6 +886,7 @@
         const CHART_DATA_URL = "daily-dashboard-data.json";
         const YEARLY_DATA_URL = "monthly-dashboard-data.json";
         const GOLD_DATA_URL = "gold-asset-value-matching/gold-rate-data.json";
+        const PRI_DATA_URL = "pri-dashboard/pri-data.json";
         // Gold Rate Trends lines, in the colours of the variant buttons
         const GOLD_VARIANTS = {
             '18k': { label: '18 Karat', color: '#c9c418' },
@@ -788,9 +976,9 @@
          * Returns null only if both files fail to load.
          */
         async function loadDashboardData() {
-            const [daily, yearly, gold] = await Promise.all(
-                [loadJson(CHART_DATA_URL), loadJson(YEARLY_DATA_URL), loadJson(GOLD_DATA_URL)]);
-            return daily || yearly || gold ? { daily, yearly, gold } : null;
+            const [daily, yearly, gold, pri] = await Promise.all(
+                [loadJson(CHART_DATA_URL), loadJson(YEARLY_DATA_URL), loadJson(GOLD_DATA_URL), loadJson(PRI_DATA_URL)]);
+            return daily || yearly || gold || pri ? { daily, yearly, gold, pri } : null;
         }
 
         /**
@@ -1279,6 +1467,7 @@
          */
         let salonStatus = null;  // { time, isUpdated } for the Salon charts, from the last data load
         let goldStatus = null;   // the same for the Gold Rate Trends chart
+        let priStatus = null;    // the same for the PRI pages
 
         /** Status from a "last_updated" text: green when it was updated today (India time). */
         function statusFrom(lastUpdatedText) {
@@ -1297,6 +1486,11 @@
             const goldHistory = (data && data.gold && data.gold.history) || [];
             const todayIst = new Date(Date.now() + IST_OFFSET_MS).toISOString().slice(0, 10);
             goldStatus.isUpdated = goldHistory.length > 0 && goldHistory[goldHistory.length - 1].date === todayIst;
+            // PRI is read every hour: up to date while the last read is under 75 minutes old
+            const pri = data && data.pri;
+            priStatus = statusFrom(pri && pri.last_updated);
+            const priChecked = pri && pri.checked_at ? Date.parse(pri.checked_at) : NaN;
+            priStatus.isUpdated = !isNaN(priChecked) && Date.now() - priChecked < 75 * 60000;
             renderNavStatus();
         }
 
@@ -1335,6 +1529,8 @@
                 info = salonStatus;
             } else if (slide && slide.dataset.group === 'Gold') {
                 info = goldStatus;
+            } else if (slide && slide.dataset.group === 'PRI') {
+                info = priStatus;
             } else if (slide && slide.dataset.embed === 'claude') {
                 info = readClaudeStatus(slide);
             }
@@ -1399,6 +1595,128 @@
          * A chart that cannot be drawn shows a "retrying" note; returns false in that case,
          * and the next auto-refresh tries again.
          */
+        /* ---------- PRI assessment pages ---------- */
+        let priPerson = 0;  // which employee the Individual page shows
+        const PRI_COLUMNS = [
+            ['completed', 'Completed'], ['planned', 'Planned'], ['pct', 'Completion'],
+            ['carried_in', 'Previous-day incomplete'], ['moved_same_sprint', 'Moved day (same sprint)'],
+            ['moved_other_sprint', 'Moved day (other sprint)'], ['backlog_to_sprint', 'Backlog → current sprint'],
+            ['to_other_sprint', 'Moved to other sprint'], ['prev_sprint_incomplete', 'Previous-sprint incomplete'],
+        ];
+
+        function priEscape(text) {
+            const div = document.createElement('div');
+            div.textContent = text == null ? '' : String(text);
+            return div.innerHTML;
+        }
+
+        function priPctColor(pct) {
+            return pct >= 80 ? '#3aa66a' : pct >= 50 ? '#e0a52a' : '#d9574b';
+        }
+
+        function priPctCell(pct) {
+            if (pct == null) {
+                return '<td class="zero">-</td>';
+            }
+            return '<td><div class="pri-pct"><i style="width:' + Math.min(pct, 100) + '%;background:' + priPctColor(pct) +
+                '"></i><b>' + pct + '%</b></div></td>';
+        }
+
+        function priRow(name, counts, cls) {
+            const cells = PRI_COLUMNS.map(([key]) => key === 'pct' ? priPctCell(counts.pct)
+                : '<td class="' + (counts[key] ? '' : 'zero') + '">' + (counts[key] || 0) + '</td>').join('');
+            return '<tr class="' + (cls || '') + '"><td title="' + priEscape(name) + '">' + priEscape(name) + '</td>' + cells + '</tr>';
+        }
+
+        function priStats(id, team) {
+            renderStats(id, [
+                ['Tasks completed', team ? team.completed : '-'],
+                ['Tasks planned', team ? team.planned : '-'],
+                ['Completion', team && team.pct != null ? team.pct + '%' : '-'],
+            ]);
+        }
+
+        /** A table page (Group, Week, Sprint, Month): a row per employee and the team total. */
+        function renderPriPeriod(slug, title, period, note, emptyText) {
+            document.getElementById('pri-' + slug + '-title').textContent = period ? title + ': ' + period.label : title;
+            priStats('pri-' + slug + '-stats', period && period.team);
+            document.getElementById('pri-' + slug + '-note').textContent = note || '';
+            const box = document.getElementById('pri-' + slug + '-table');
+            if (!period || !period.rows.length) {
+                box.innerHTML = '<p class="pri-empty">' + (period ? 'No work recorded for this period.' : emptyText) + '</p>';
+                return;
+            }
+            const head = '<tr><th>Employee</th>' + PRI_COLUMNS.map(([, label]) => '<th>' + label + '</th>').join('') + '</tr>';
+            const rows = period.rows.map(r => priRow(r.name, r)).join('') + priRow('Team', period.team, 'pri-team');
+            box.innerHTML = '<table class="pri-table">' + head + rows + '</table>';
+            // Every row fits on screen: smaller text when there are many employees
+            const available = box.clientHeight || 400;
+            const size = box.clientWidth < 700 ? 13  // (phones: the table scrolls sideways)
+                : Math.max(10, Math.min(24, Math.floor(available / ((period.rows.length + 2.5) * 1.9))));
+            box.querySelector('table').style.fontSize = size + 'px';
+        }
+
+        /** The Individual page: one employee - yesterday's numbers, the tasks they completed, their last 7 days. */
+        function renderPriIndividual(pri) {
+            const people = (pri && pri.individual) || [];
+            const tasksBox = document.getElementById('pri-ind-tasks');
+            const canvas = document.getElementById('pri-ind-chart');
+            const old = window.Chart ? Chart.getChart(canvas) : null;
+            if (old) {
+                old.destroy();
+            }
+            if (!people.length) {
+                document.getElementById('pri-ind-title').textContent = 'PRI Individual';
+                priStats('pri-ind-stats', null);
+                tasksBox.innerHTML = '<p class="pri-empty">' + (pri ? 'No employee has work recorded yet.' : 'PRI data is not available yet.') + '</p>';
+                return;
+            }
+            const p = people[((priPerson % people.length) + people.length) % people.length];
+            const y = p.yesterday;
+            document.getElementById('pri-ind-title').textContent = 'PRI Individual: ' + p.name;
+            renderStats('pri-ind-stats', [
+                ['Completed yesterday', y.completed], ['Planned yesterday', y.planned],
+                ['Completion', y.pct != null ? y.pct + '%' : '-'],
+            ]);
+            const shown = p.done_tasks.slice(0, 14);
+            tasksBox.innerHTML = '<h3>Completed yesterday (' + p.done_tasks.length + ')</h3>' + (p.done_tasks.length
+                ? '<ol>' + shown.map(t => '<li><span class="pri-key">' + priEscape(t.key || '') + '</span>' + priEscape(t.title) + '</li>').join('') +
+                  (p.done_tasks.length > shown.length ? '<li class="pri-empty">and ' + (p.done_tasks.length - shown.length) + ' more</li>' : '') + '</ol>'
+                : '<p class="pri-empty">No task completed yesterday.</p>') +
+                '<p class="pri-empty" style="margin-top:10px">Previous-day incomplete: <b>' + y.carried_in + '</b> &middot; Moved days: <b>' +
+                (y.moved_same_sprint + y.moved_other_sprint) + '</b> &middot; Sprint moves: <b>' + (y.backlog_to_sprint + y.to_other_sprint) +
+                '</b> &middot; Previous-sprint incomplete: <b>' + y.prev_sprint_incomplete + '</b></p>';
+            new Chart(canvas.getContext('2d'), {
+                type: 'bar',
+                data: {
+                    labels: p.last7.map(d => d.label),
+                    datasets: [
+                        { label: 'Completed', data: p.last7.map(d => d.completed), backgroundColor: '#7c5cd6', borderRadius: 4 },
+                        { label: 'Planned', data: p.last7.map(d => d.planned), backgroundColor: '#d6ccf5', borderRadius: 4 },
+                    ],
+                },
+                options: {
+                    responsive: true, maintainAspectRatio: false, animation: false,
+                    plugins: {
+                        legend: { position: 'top' },
+                        datalabels: { anchor: 'end', align: 'end', font: { weight: 'bold' }, color: '#333',
+                                      formatter: v => v || '' },
+                    },
+                    scales: { y: { beginAtZero: true, ticks: { precision: 0 }, grace: '15%' } },
+                },
+                plugins: window.ChartDataLabels ? [ChartDataLabels] : [],
+            });
+        }
+
+        function renderPri(pri) {
+            const note = pri ? pri.note : 'PRI data is not available yet.';
+            renderPriPeriod('group', 'PRI Group', pri && pri.group, note, 'PRI data is not available yet.');
+            renderPriPeriod('week', 'PRI Week', pri && pri.week, note, 'PRI data is not available yet.');
+            renderPriPeriod('sprint', 'PRI Sprint', pri && pri.sprint, note, pri ? 'No closed sprint yet.' : 'PRI data is not available yet.');
+            renderPriPeriod('month', 'PRI Month', pri && pri.month, note, 'PRI data is not available yet.');
+            renderPriIndividual(pri);
+        }
+
         async function render(data) {
             lastData = data;
             await ensureChartLibraries();
@@ -1408,6 +1726,7 @@
                 ['weekly-sales-chart', () => renderWeeklyChart(data.daily)],
                 ['daily-sales-chart', () => renderDailyChart(data.daily)],
                 ['gold-rate-chart', () => renderGoldChart(data.gold)],
+                ['pri-ind-chart', () => renderPri(data.pri)],
             ];
             let allDrawn = true;
             for (const [canvasId, draw] of charts) {
@@ -1492,6 +1811,10 @@
             document.querySelector('.app').dataset.group = group;
             document.getElementById('dashboard-name').textContent = `${group} · ${slide.dataset.slideName}`;
             renderNavStatus();
+            if (group === 'PRI' && slide.dataset.slideName === 'Individual' && lastData && lastData.pri && window.Chart) {
+                priPerson += 1;  // each visit shows the next employee
+                renderPriIndividual(lastData.pri);
+            }
             // Keep the active tab visible when the tab strip is scrolled (narrow screens)
             const tab = rotation.tabs[rotation.index];
             if (tab) {
