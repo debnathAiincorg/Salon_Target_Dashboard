@@ -29,6 +29,7 @@ import re
 import subprocess
 import sys
 import time
+import urllib.parse
 import urllib.robotparser
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -241,6 +242,13 @@ def mia_rates():
     return rates
 
 
+def is_tanishq_page(source_url):
+    """True for a rate read from Tanishq's own pages (Mia, or tanishq.co.in read in Chrome by
+    apply_tanishq_page.py), which a news article must never overwrite."""
+    host = urllib.parse.urlparse(source_url).hostname or ""
+    return host.endswith("miabytanishq.com") or host.endswith("tanishq.co.in")
+
+
 def goodreturns_update(session, history, read_before, today):
     """Backup: add days from Goodreturns' Tanishq articles. Returns (days added, warnings)."""
     robots = urllib.robotparser.RobotFileParser()
@@ -274,7 +282,7 @@ def goodreturns_update(session, history, read_before, today):
             continue
         rates = choose_rates(extract_rates(text, published_day), url, warnings)
         for day in sorted(rates, reverse=True):
-            if day in history and "miabytanishq" in history[day].get("source", ""):
+            if day in history and is_tanishq_page(history[day].get("source", "")):
                 continue  # Tanishq's own rate is already saved for this day
             if accept(history, rates[day], warnings):
                 added += 1
@@ -324,8 +332,9 @@ def main():
     cutoff = (today - timedelta(days=KEEP_DAYS)).isoformat()
     points = sorted((p for d, p in history.items() if d >= cutoff), key=lambda p: p["date"])
     output = {
+        **saved,  # keeps fields written by apply_tanishq_page.py (the daily read in Chrome)
         "last_updated": format_ist_timestamp() if changed else saved.get("last_updated", format_ist_timestamp()),
-        "source": source or MIA_SOURCE,
+        "source": source or saved.get("source") or MIA_SOURCE,
         "unit": "INR per gram",
         "chart_days": CHART_DAYS,
         "history": points,
