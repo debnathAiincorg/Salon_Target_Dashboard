@@ -1,6 +1,6 @@
 {
- "last_updated": "11 December 2026, 5:00 PM IST",
- "checked_at": "2026-12-11T11:30:19Z",
+ "last_updated": "11 December 2026, 6:00 PM IST",
+ "checked_at": "2026-12-11T12:30:17Z",
  "today": "2026-12-11",
  "yesterday": "2026-12-10",
  "group": {
@@ -61,7 +61,7 @@
     "to_other_sprint": 1,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
-    "moved_other_sprint": 0,
+    "moved_other_sprint": 1,
     "pct": 0
    },
    {
@@ -89,7 +89,7 @@
     "to_other_sprint": 4,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 12,
-    "moved_other_sprint": 7,
+    "moved_other_sprint": 6,
     "pct": 17
    },
    {
@@ -337,7 +337,7 @@
     "to_other_sprint": 1,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 13,
-    "moved_other_sprint": 10,
+    "moved_other_sprint": 15,
     "pct": 40
    },
    {
@@ -350,8 +350,8 @@
     "backlog_to_sprint": 0,
     "to_other_sprint": 3,
     "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 2,
-    "moved_other_sprint": 0,
+    "moved_same_sprint": 3,
+    "moved_other_sprint": 1,
     "pct": 11
    },
    {
@@ -378,7 +378,7 @@
     "backlog_to_sprint": 0,
     "to_other_sprint": 7,
     "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 27,
+    "moved_same_sprint": 26,
     "moved_other_sprint": 11,
     "pct": 36
    },
@@ -434,7 +434,7 @@
    "to_other_sprint": 11,
    "prev_sprint_incomplete": 0,
    "moved_same_sprint": 42,
-   "moved_other_sprint": 21,
+   "moved_other_sprint": 27,
    "pct": 13
   }
  },
@@ -779,7 +779,7 @@
     "to_other_sprint": 1,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
-    "moved_other_sprint": 0,
+    "moved_other_sprint": 1,
     "pct": 0
    },
    "done_tasks": [],
@@ -901,7 +901,7 @@
     "to_other_sprint": 4,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 12,
-    "moved_other_sprint": 7,
+    "moved_other_sprint": 6,
     "pct": 17
    },
    "done_tasks": [
