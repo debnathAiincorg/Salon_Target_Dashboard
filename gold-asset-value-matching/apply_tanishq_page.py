@@ -83,7 +83,11 @@ def read_table(text):
 
 
 def merge(points):
-    """Write the points into the data file. Returns True if any rate changed."""
+    """Write the points into the data file. Returns True if any rate changed.
+
+    "last_updated" is refreshed on every successful read (even when Tanishq's rate is the
+    same), so the dashboard shows that the 10 AM and 3 PM checks both ran.
+    """
     saved = json.loads(DATA_FILE.read_text(encoding="utf-8")) if DATA_FILE.exists() else {}
     history = {p["date"]: p for p in saved.get("history", []) if "source" in p}
     before = json.dumps(sorted(history.items()))
@@ -95,7 +99,7 @@ def merge(points):
     output.update({
         # Same format as the Salon data, e.g. "21 November 2026, 10:00 AM IST"
         "last_updated": f"{now.day} {now.strftime('%B %Y')}, {now.strftime('%I').lstrip('0') or '12'}:"
-                        f"{now.strftime('%M %p')} IST" if changed else saved.get("last_updated"),
+                        f"{now.strftime('%M %p')} IST",
         "source": SOURCE,
         "unit": "INR per gram",
         "chart_days": saved.get("chart_days", 31),
@@ -122,11 +126,11 @@ def main():
     for attempt in range(1, PUSH_ATTEMPTS + 1):
         git("fetch", "-q", "origin", "main")
         git("reset", "-q", "--hard", "origin/main")
-        if not merge(points):
-            print("No rate changed - nothing to push.")
-            return
+        changed = merge(points)
+        print("Rate changed." if changed else "Rate unchanged - saving the new check time.")
         git("add", DATA_PATH_IN_REPO)
-        git("commit", "-q", "-m", "chore: update Tanishq gold rate (read from tanishq.co.in in Chrome)")
+        git("commit", "-q", "-m", "chore: update Tanishq gold rate (read from tanishq.co.in in Chrome)"
+            if changed else "chore: Tanishq gold rate checked - unchanged")
         if git("push", "-q", "origin", "HEAD:main", check=False).returncode == 0:
             print(f"Pushed (attempt {attempt}).")
             return
