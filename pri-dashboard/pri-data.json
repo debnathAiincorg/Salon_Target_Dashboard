@@ -1,151 +1,151 @@
 {
- "last_updated": "11 December 2026, 10:00 PM IST",
- "checked_at": "2026-12-11T17:30:15Z",
- "today": "2026-12-11",
- "yesterday": "2026-12-10",
+ "last_updated": "12 December 2026, 12:00 AM IST",
+ "checked_at": "2026-12-11T18:30:19Z",
+ "today": "2026-12-12",
+ "yesterday": "2026-12-11",
  "group": {
-  "label": "Yesterday (10 Dec)",
-  "start": "2026-12-10",
-  "end": "2026-12-10",
+  "label": "Yesterday (11 Dec)",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
   "rows": [
    {
     "id": "2",
     "name": "Anurima Nath",
     "completed": 0,
-    "planned": 9,
+    "planned": 0,
     "carried_in": 9,
-    "carried_out": 9,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    {
     "id": "3",
     "name": "Atreyee Majumder",
     "completed": 0,
-    "planned": 29,
+    "planned": 0,
     "carried_in": 29,
-    "carried_out": 29,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    {
     "id": "1",
     "name": "Debnath Paul",
-    "completed": 0,
-    "planned": 49,
-    "carried_in": 35,
-    "carried_out": 49,
+    "completed": 44,
+    "planned": 44,
+    "carried_in": 49,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
-    "moved_other_sprint": 0,
-    "pct": 0
+    "moved_other_sprint": 13,
+    "pct": 100
    },
    {
     "id": "4",
     "name": "Debrup Mondal",
-    "completed": 0,
-    "planned": 136,
-    "carried_in": 116,
-    "carried_out": 136,
+    "completed": 3,
+    "planned": 3,
+    "carried_in": 136,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
-    "to_other_sprint": 1,
+    "to_other_sprint": 9,
     "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 0,
-    "moved_other_sprint": 1,
-    "pct": 0
+    "moved_same_sprint": 2,
+    "moved_other_sprint": 17,
+    "pct": 100
    },
    {
     "id": "5",
     "name": "Madhuparna Naskar",
     "completed": 0,
-    "planned": 40,
+    "planned": 0,
     "carried_in": 40,
-    "carried_out": 40,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    {
     "id": "6",
     "name": "Pradip Ray",
-    "completed": 4,
-    "planned": 23,
-    "carried_in": 17,
-    "carried_out": 19,
+    "completed": 1,
+    "planned": 1,
+    "carried_in": 19,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
-    "to_other_sprint": 4,
+    "to_other_sprint": 1,
     "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 12,
-    "moved_other_sprint": 6,
-    "pct": 17
+    "moved_same_sprint": 0,
+    "moved_other_sprint": 3,
+    "pct": 100
    },
    {
     "id": "7",
     "name": "Pratim Rath",
     "completed": 0,
-    "planned": 29,
+    "planned": 0,
     "carried_in": 29,
-    "carried_out": 29,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    {
     "id": "9",
     "name": "Rahul Paul",
     "completed": 0,
-    "planned": 45,
+    "planned": 0,
     "carried_in": 45,
-    "carried_out": 45,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    {
     "id": "8",
     "name": "Srijan Banerjee",
     "completed": 0,
-    "planned": 37,
+    "planned": 0,
     "carried_in": 37,
-    "carried_out": 37,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    }
   ],
   "team": {
-   "completed": 4,
-   "planned": 397,
-   "carried_in": 357,
-   "carried_out": 393,
+   "completed": 48,
+   "planned": 48,
+   "carried_in": 393,
+   "carried_out": 0,
    "backlog_to_sprint": 0,
-   "to_other_sprint": 5,
+   "to_other_sprint": 10,
    "prev_sprint_incomplete": 0,
-   "moved_same_sprint": 12,
-   "moved_other_sprint": 7,
-   "pct": 1
+   "moved_same_sprint": 2,
+   "moved_other_sprint": 33,
+   "pct": 100
   }
  },
  "week": {
@@ -296,7 +296,7 @@
  "month": {
   "label": "December 2026 so far",
   "start": "2026-12-01",
-  "end": "2026-12-11",
+  "end": "2026-12-12",
   "rows": [
    {
     "id": "2",
@@ -589,24 +589,18 @@
    "name": "Anurima Nath",
    "yesterday": {
     "completed": 0,
-    "planned": 9,
+    "planned": 0,
     "carried_in": 9,
-    "carried_out": 9,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    "done_tasks": [],
    "last7": [
-    {
-     "date": "2026-12-04",
-     "label": "4 Dec",
-     "completed": 0,
-     "planned": 0
-    },
     {
      "date": "2026-12-05",
      "label": "5 Dec",
@@ -642,6 +636,12 @@
      "label": "10 Dec",
      "completed": 0,
      "planned": 9
+    },
+    {
+     "date": "2026-12-11",
+     "label": "11 Dec",
+     "completed": 0,
+     "planned": 0
     }
    ]
   },
@@ -650,24 +650,18 @@
    "name": "Atreyee Majumder",
    "yesterday": {
     "completed": 0,
-    "planned": 29,
+    "planned": 0,
     "carried_in": 29,
-    "carried_out": 29,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    "done_tasks": [],
    "last7": [
-    {
-     "date": "2026-12-04",
-     "label": "4 Dec",
-     "completed": 0,
-     "planned": 0
-    },
     {
      "date": "2026-12-05",
      "label": "5 Dec",
@@ -703,6 +697,12 @@
      "label": "10 Dec",
      "completed": 0,
      "planned": 29
+    },
+    {
+     "date": "2026-12-11",
+     "label": "11 Dec",
+     "completed": 0,
+     "planned": 0
     }
    ]
   },
@@ -710,25 +710,196 @@
    "id": "1",
    "name": "Debnath Paul",
    "yesterday": {
-    "completed": 0,
-    "planned": 49,
-    "carried_in": 35,
-    "carried_out": 49,
+    "completed": 44,
+    "planned": 44,
+    "carried_in": 49,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
-    "moved_other_sprint": 0,
-    "pct": 0
+    "moved_other_sprint": 13,
+    "pct": 100
    },
-   "done_tasks": [],
-   "last7": [
+   "done_tasks": [
     {
-     "date": "2026-12-04",
-     "label": "4 Dec",
-     "completed": 0,
-     "planned": 0
+     "key": "AD-9966",
+     "title": "- Daily task completion count - Tasks moved from backlog to current sprint - Tasks moved to other sprints - Previous day incomplete tasks - Previous sprint incomplete tasks - Tasks moved to other days in same sprint - Tasks moved to other days in other sprints"
     },
+    {
+     "key": "AD-9765",
+     "title": "pri apic"
+    },
+    {
+     "key": "AD-10051",
+     "title": "AI Agents & Automations graphic tital - remove and graphic work shimentinacely and title maintain more spece and need graph size of spece cover"
+    },
+    {
+     "key": "AD-9963",
+     "title": "Pri assessment dashboard - Day total completion - Individual task completion - Individual view - Group view - Previous day - Previous week - Previous sprint assessment - Monthly assessment Daily task completion doesn't need permission. Automatic daily tasks move to the next day. - Category: daily task - Identifier"
+    },
+    {
+     "key": "AD-9904",
+     "title": "aws and data science forecast and prediction"
+    },
+    {
+     "key": "AD-10026",
+     "title": "For any action selection, if the task remains on the board, then the selection will be continued on the same task. for main and sub task and user and admin"
+    },
+    {
+     "key": "AD-9981",
+     "title": "Incomplete previous sprint tasks should come down below the current sprint. Not happening currently."
+    },
+    {
+     "key": "AD-10042",
+     "title": "If, inside the task, I am scheduling for future sprints, those are appearing in the backlog. That shouldn't happen. for main and sub task"
+    },
+    {
+     "key": "AD-10006",
+     "title": "In new task box keep dedicated, assign, and unassign others button.  Also, in the edit or undo option, the cursor should be in the title at the end."
+    },
+    {
+     "key": "AD-9961",
+     "title": "Subtask box layout"
+    },
+    {
+     "key": "AD-9932",
+     "title": "Subttask should be cards not rows"
+    },
+    {
+     "key": "AD-9924",
+     "title": "Arrow buttons should keep working in the sub-menu options as well, like in Sprint not only sprint like other also and please make right manue select color little darker becouse it is very light ."
+    },
+    {
+     "key": "AD-9931",
+     "title": "Subtasks can be moved to another subtask from the edit menu. Also, subtags should be draggable from anywhere, not only from the left corner."
+    },
+    {
+     "key": "AD-9903",
+     "title": "correct respected item in blocked"
+    },
+    {
+     "key": "AD-9318",
+     "title": "Claude API Usage Dashboard"
+    },
+    {
+     "key": "AD-9896",
+     "title": "Only the current day and tomorrow should be seen. Others are not visible, but if I want to see the other days as well, the option should be there in the menu button by default off. Also, in the edit menu, there should be a button for \"Move to next day\" to move the task next next day not tomorrow for all user and admin and also for main task and sub task"
+    },
+    {
+     "key": "AD-9926",
+     "title": "Make task on its own should come just after the parent task."
+    },
+    {
+     "key": "AD-9916",
+     "title": "nav bar fixed and 10 demo"
+    },
+    {
+     "key": "AD-9845",
+     "title": "Color coding options should be in the same edit menu, not in a submenu. Also, follow the same for other submenus as well whenever possible."
+    },
+    {
+     "key": "AD-9914",
+     "title": "services animation start tougether"
+    },
+    {
+     "key": "AD-9849",
+     "title": "service 7 point left to right moving  patalax"
+    },
+    {
+     "key": "AD-9919",
+     "title": "FDH   1. Forward-deployed engineers  2.expert architeche and engineer at your doorstep  3.Empowering organizations with advanced solutions driven by engineering excellence, precision and timely execution"
+    },
+    {
+     "key": "AD-9907",
+     "title": "In the schedule, the current day should not come. The following same day should be at the bottom on the days."
+    },
+    {
+     "key": "AD-9912",
+     "title": "after saving task, directly board page should come, not the pop-up box means the showing task page no need and for sub task it should be open the all sub task page"
+    },
+    {
+     "key": "AD-9915",
+     "title": "orchestration multi agent     1. knowledge gendering 2. solution design  3.engineering 4. testing      a.reserch architecture c. code d.accuracy   |deploy|"
+    },
+    {
+     "key": "AD-9941",
+     "title": "Escape button should unselect task , and Control Down should also work for multi-selects task.  for  main task and sub task"
+    },
+    {
+     "key": "AD-9929",
+     "title": "M+T: move top, M+B: move down.  for  main task and sub task"
+    },
+    {
+     "key": "AD-9870",
+     "title": "All previous tasks, all previously labeled tasks: bring to the backlog for the current sprint if not already marked in other future sprints."
+    },
+    {
+     "key": "AD-9927",
+     "title": "when user and admin click \"Make a task of its own\" then task will remove from sub task task rignt, so this task should come just after the parent tasks in the same block."
+    },
+    {
+     "key": "AD-9910",
+     "title": "A button for assigning menu and Shift + S-arrow buttons for multi-selection"
+    },
+    {
+     "key": "AD-9943",
+     "title": "S+A, for select all  tasks.  for  main task and sub task"
+    },
+    {
+     "key": "AD-9911",
+     "title": "E for edit page open for  main task and sub task"
+    },
+    {
+     "key": "AD-9906",
+     "title": "R for right-click manue open for main task and sub task"
+    },
+    {
+     "key": "AD-9937",
+     "title": "E for edit page open, U for undo.  for  main task and sub task"
+    },
+    {
+     "key": "AD-9925",
+     "title": "D+D After done working perfect, but i need the next task should be selected after done."
+    },
+    {
+     "key": "AD-9878",
+     "title": "Section bar from top, also in Edit menu"
+    },
+    {
+     "key": "AD-9879",
+     "title": "Sections from the top and also in the Edit menu Backspace or Delete to delete sections."
+    },
+    {
+     "key": "AD-9824",
+     "title": "In a new task, assign, not a drop-down menu, but cards, and also assign to a dedicated person, but not myself."
+    },
+    {
+     "key": "AD-9612",
+     "title": "Pri development automation, daily PR automation"
+    },
+    {
+     "key": "AD-9882",
+     "title": "click n+d: new task for Debnath. n+p: new task for Pradip, in backlogs. Also, add, assign, and unassign myself, and assign someone else in the new task box.applicable for main and sub task also"
+    },
+    {
+     "key": "AD-9874",
+     "title": "Keyboard keys should work in the Make subtask of the submenu and also in other menus and  right-click menus. for all"
+    },
+    {
+     "key": "AD-9884",
+     "title": "select and double click m+n (m and n is small letter) should move to the next day. select and double click m+b (m and b is small letter)should move to the backlog.applicable for main and sub task also"
+    },
+    {
+     "key": "AD-9880",
+     "title": "Unassigned inside the task menu for subtasks: the unassigned option should work correctly."
+    },
+    {
+     "key": "AD-9873",
+     "title": "Scrolling inside, make a subtask of not working"
+    }
+   ],
+   "last7": [
     {
      "date": "2026-12-05",
      "label": "5 Dec",
@@ -764,6 +935,12 @@
      "label": "10 Dec",
      "completed": 0,
      "planned": 49
+    },
+    {
+     "date": "2026-12-11",
+     "label": "11 Dec",
+     "completed": 44,
+     "planned": 44
     }
    ]
   },
@@ -771,25 +948,32 @@
    "id": "4",
    "name": "Debrup Mondal",
    "yesterday": {
-    "completed": 0,
-    "planned": 136,
-    "carried_in": 116,
-    "carried_out": 136,
+    "completed": 3,
+    "planned": 3,
+    "carried_in": 136,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
-    "to_other_sprint": 1,
+    "to_other_sprint": 9,
     "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 0,
-    "moved_other_sprint": 1,
-    "pct": 0
+    "moved_same_sprint": 2,
+    "moved_other_sprint": 17,
+    "pct": 100
    },
-   "done_tasks": [],
-   "last7": [
+   "done_tasks": [
     {
-     "date": "2026-12-04",
-     "label": "4 Dec",
-     "completed": 3,
-     "planned": 3
+     "key": "AD-9349",
+     "title": "Accounts"
     },
+    {
+     "key": "AD-9671",
+     "title": "Implement CI/CD."
+    },
+    {
+     "key": "AD-10143",
+     "title": "Try moving to medium for direct applications."
+    }
+   ],
+   "last7": [
     {
      "date": "2026-12-05",
      "label": "5 Dec",
@@ -825,6 +1009,12 @@
      "label": "10 Dec",
      "completed": 0,
      "planned": 136
+    },
+    {
+     "date": "2026-12-11",
+     "label": "11 Dec",
+     "completed": 3,
+     "planned": 3
     }
    ]
   },
@@ -833,24 +1023,18 @@
    "name": "Madhuparna Naskar",
    "yesterday": {
     "completed": 0,
-    "planned": 40,
+    "planned": 0,
     "carried_in": 40,
-    "carried_out": 40,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    "done_tasks": [],
    "last7": [
-    {
-     "date": "2026-12-04",
-     "label": "4 Dec",
-     "completed": 0,
-     "planned": 0
-    },
     {
      "date": "2026-12-05",
      "label": "5 Dec",
@@ -886,6 +1070,12 @@
      "label": "10 Dec",
      "completed": 0,
      "planned": 40
+    },
+    {
+     "date": "2026-12-11",
+     "label": "11 Dec",
+     "completed": 0,
+     "planned": 0
     }
    ]
   },
@@ -893,42 +1083,24 @@
    "id": "6",
    "name": "Pradip Ray",
    "yesterday": {
-    "completed": 4,
-    "planned": 23,
-    "carried_in": 17,
-    "carried_out": 19,
+    "completed": 1,
+    "planned": 1,
+    "carried_in": 19,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
-    "to_other_sprint": 4,
+    "to_other_sprint": 1,
     "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 12,
-    "moved_other_sprint": 6,
-    "pct": 17
+    "moved_same_sprint": 0,
+    "moved_other_sprint": 3,
+    "pct": 100
    },
    "done_tasks": [
     {
-     "key": "AD-5859",
-     "title": "Process salary"
-    },
-    {
-     "key": "AD-10165",
-     "title": "SSM Report Printout"
-    },
-    {
-     "key": "AD-8135",
-     "title": "confirm  CA for Rahul"
-    },
-    {
-     "key": "AD-8511",
-     "title": "leave policy mail"
+     "key": "AD-10175",
+     "title": "ABCD"
     }
    ],
    "last7": [
-    {
-     "date": "2026-12-04",
-     "label": "4 Dec",
-     "completed": 2,
-     "planned": 2
-    },
     {
      "date": "2026-12-05",
      "label": "5 Dec",
@@ -964,6 +1136,12 @@
      "label": "10 Dec",
      "completed": 4,
      "planned": 23
+    },
+    {
+     "date": "2026-12-11",
+     "label": "11 Dec",
+     "completed": 1,
+     "planned": 1
     }
    ]
   },
@@ -972,24 +1150,18 @@
    "name": "Pratim Rath",
    "yesterday": {
     "completed": 0,
-    "planned": 29,
+    "planned": 0,
     "carried_in": 29,
-    "carried_out": 29,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    "done_tasks": [],
    "last7": [
-    {
-     "date": "2026-12-04",
-     "label": "4 Dec",
-     "completed": 0,
-     "planned": 0
-    },
     {
      "date": "2026-12-05",
      "label": "5 Dec",
@@ -1025,6 +1197,12 @@
      "label": "10 Dec",
      "completed": 0,
      "planned": 29
+    },
+    {
+     "date": "2026-12-11",
+     "label": "11 Dec",
+     "completed": 0,
+     "planned": 0
     }
    ]
   },
@@ -1033,24 +1211,18 @@
    "name": "Rahul Paul",
    "yesterday": {
     "completed": 0,
-    "planned": 45,
+    "planned": 0,
     "carried_in": 45,
-    "carried_out": 45,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    "done_tasks": [],
    "last7": [
-    {
-     "date": "2026-12-04",
-     "label": "4 Dec",
-     "completed": 0,
-     "planned": 0
-    },
     {
      "date": "2026-12-05",
      "label": "5 Dec",
@@ -1086,6 +1258,12 @@
      "label": "10 Dec",
      "completed": 0,
      "planned": 45
+    },
+    {
+     "date": "2026-12-11",
+     "label": "11 Dec",
+     "completed": 0,
+     "planned": 0
     }
    ]
   },
@@ -1094,24 +1272,18 @@
    "name": "Srijan Banerjee",
    "yesterday": {
     "completed": 0,
-    "planned": 37,
+    "planned": 0,
     "carried_in": 37,
-    "carried_out": 37,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    "done_tasks": [],
    "last7": [
-    {
-     "date": "2026-12-04",
-     "label": "4 Dec",
-     "completed": 0,
-     "planned": 0
-    },
     {
      "date": "2026-12-05",
      "label": "5 Dec",
@@ -1147,6 +1319,12 @@
      "label": "10 Dec",
      "completed": 0,
      "planned": 37
+    },
+    {
+     "date": "2026-12-11",
+     "label": "11 Dec",
+     "completed": 0,
+     "planned": 0
     }
    ]
   }
