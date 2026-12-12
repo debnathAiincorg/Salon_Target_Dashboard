@@ -974,6 +974,12 @@
             if (amount < 3000) return ABOVE_TARGET_COLOR;
             return TOP_DAY_COLOR;
         }
+        // Yearly page bars (one per month): red below 60,000, yellow 60,000-69,999, green from 70,000
+        function monthlyBarColor(amount) {
+            if (amount < 60000) return BELOW_TARGET_COLOR;
+            if (amount < 70000) return MID_DAY_COLOR;
+            return ABOVE_TARGET_COLOR;
+        }
         const IST_OFFSET_MS = 5.5 * 60 * 60 * 1000;  // India has no daylight saving
         const UPDATE_DUE_HOUR_IST = 0;  // From midnight (a new day) the data counts as pending until the next refresh
         const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July',
@@ -1357,6 +1363,7 @@
                 suggestedMax: target,
                 extraDatasets: target ? [referenceLine('Target', target, months.length)] : [],
                 secondLabels: target ? differences : null,
+                barColors: sales.map(monthlyBarColor),
             });
         }
 
