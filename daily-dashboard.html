@@ -1808,9 +1808,27 @@
             });
         }
 
+        /*
+         * The Group page shows only these people, in this order. The Team row and the KPI cards
+         * are added up again from just these rows, so they match the table.
+         */
+        const PRI_GROUP_PEOPLE = ['Debrup Mondal', 'Pradip Ray', 'Debnath Paul'];
+
+        function onlyGroupPeople(period) {
+            if (!period) return period;
+            const byName = new Map(period.rows.map(r => [r.name.trim().toLowerCase(), r]));
+            const rows = PRI_GROUP_PEOPLE.map(name => byName.get(name.toLowerCase())).filter(Boolean);
+            const team = {};
+            for (const [key] of PRI_COLUMNS) {
+                if (key !== 'pct') team[key] = rows.reduce((sum, r) => sum + (r[key] || 0), 0);
+            }
+            team.pct = team.planned ? Math.round(100 * team.completed / team.planned) : null;
+            return { ...period, rows, team };
+        }
+
         function renderPri(pri) {
             const note = pri ? pri.note : 'PRI data is not available yet.';
-            renderPriPeriod('group', 'PRI Group', pri && pri.group, note, 'PRI data is not available yet.');
+            renderPriPeriod('group', 'PRI Group', onlyGroupPeople(pri && pri.group), note, 'PRI data is not available yet.');
             renderPriPeriod('week', 'PRI Week', pri && pri.week, note, 'PRI data is not available yet.');
             renderPriPeriod('sprint', 'PRI Sprint', pri && pri.sprint, note, pri ? 'No closed sprint yet.' : 'PRI data is not available yet.');
             renderPriPeriod('month', 'PRI Month', pri && pri.month, note, 'PRI data is not available yet.');
