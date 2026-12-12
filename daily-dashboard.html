@@ -492,6 +492,50 @@
             gap: 12px;
         }
 
+        /* PRI Group: one summary bar (completed, planned, completion) instead of three KPI cards.
+           The bar fills from the left up to the completion %. */
+        #pri-group-stats {
+            display: block;
+        }
+
+        .pri-summary-bar {
+            position: relative;
+            overflow: hidden;
+            background-color: #fff;
+            border: 1px solid #ddd0fa;
+            border-left: 4px solid #7c5cd6;  /* purple, like the PRI KPI cards */
+            border-radius: 8px;
+        }
+
+        .pri-summary-bar .pri-summary-fill {
+            position: absolute;
+            inset: 0 auto 0 0;
+            opacity: 0.22;
+        }
+
+        .pri-summary-bar .pri-summary-items {
+            position: relative;
+            display: flex;
+            justify-content: space-around;
+            gap: 16px;
+            padding: 10px 14px;
+            font-size: 24px;
+            color: #555;
+        }
+
+        .pri-summary-bar b {
+            color: #000;
+            margin-left: 8px;
+        }
+
+        @media (max-width: 900px) {
+            .pri-summary-bar .pri-summary-items {
+                font-size: 13px;
+                padding: 5px 8px;
+                gap: 8px;
+            }
+        }
+
         /* Monthly and Yearly pages have four KPI cards */
         #daily-stats,
         #yearly-stats {
@@ -1736,10 +1780,28 @@
             ]);
         }
 
+        /** PRI Group: completed, planned and completion in one bar, filled up to the completion %. */
+        function priSummaryBar(id, team) {
+            const pct = team && team.pct != null ? team.pct : null;
+            const item = (label, value) => '<span>' + label + '<b>' + priEscape(value) + '</b></span>';
+            document.getElementById(id).innerHTML =
+                '<div class="pri-summary-bar">' +
+                (pct != null ? '<div class="pri-summary-fill" style="width:' + Math.min(pct, 100) + '%;background:' + priPctColor(pct) + '"></div>' : '') +
+                '<div class="pri-summary-items">' +
+                item('Tasks completed', team ? formatNumber(team.completed) : '-') +
+                item('Tasks planned', team ? formatNumber(team.planned) : '-') +
+                item('Completion', pct != null ? pct + '%' : '-') +
+                '</div></div>';
+        }
+
         /** A table page (Group, Week, Sprint, Month): a row per employee and the team total. */
         function renderPriPeriod(slug, title, period, note, emptyText) {
             document.getElementById('pri-' + slug + '-title').textContent = period ? title + ': ' + period.label : title;
-            priStats('pri-' + slug + '-stats', period && period.team);
+            if (slug === 'group') {
+                priSummaryBar('pri-group-stats', period && period.team);
+            } else {
+                priStats('pri-' + slug + '-stats', period && period.team);
+            }
             document.getElementById('pri-' + slug + '-note').textContent = note || '';
             const box = document.getElementById('pri-' + slug + '-table');
             if (!period || !period.rows.length) {
