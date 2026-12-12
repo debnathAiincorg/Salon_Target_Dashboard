@@ -874,6 +874,34 @@
         </section>
     </main>
 
+    <script>
+        /*
+         * Runs immediately, before the page is first drawn: after a refresh, show the page
+         * that was on screen (saved by rememberSlide below) instead of Salon · Monthly.
+         * The main script starts only after the chart libraries have downloaded, which is
+         * too late - Salon · Monthly would flash first.
+         */
+        (function () {
+            try {
+                const saved = sessionStorage.getItem('dashboard-current-slide');
+                if (!saved) return;
+                const slides = Array.from(document.querySelectorAll('.chart-card'));
+                const target = slides.find(s => `${s.dataset.group}/${s.dataset.slideName}` === saved);
+                if (!target) return;
+                for (const slide of slides) {
+                    slide.classList.toggle('active', slide === target);
+                    slide.setAttribute('aria-hidden', String(slide !== target));
+                }
+                const app = document.querySelector('.app');
+                if (app) app.dataset.group = target.dataset.group;
+                const name = document.getElementById('dashboard-name');
+                if (name) name.textContent = `${target.dataset.group} · ${target.dataset.slideName}`;
+            } catch (error) {
+                // Storage blocked: the page simply starts at Salon · Monthly
+            }
+        })();
+    </script>
+
     <footer class="statusbar">
         <div class="rotation-progress" id="rotation-progress"></div>
         <button type="button" class="rotation-toggle" id="rotation-toggle" aria-label="Pause rotation">
