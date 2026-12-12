@@ -465,8 +465,9 @@
             gap: 12px;
         }
 
-        /* Monthly page has four KPI cards */
-        #daily-stats {
+        /* Monthly and Yearly pages have four KPI cards */
+        #daily-stats,
+        #yearly-stats {
             grid-template-columns: repeat(4, minmax(0, 1fr));
         }
 
@@ -1152,6 +1153,18 @@
         }
 
         /**
+         * KPI card for "target - sales". Target reached: green "+amount" (above target);
+         * not yet: red "-amount" (still to go). '-' when sales are missing.
+         */
+        function targetPendingCard(label, sales, target) {
+            if (typeof sales !== 'number') return [label, '-'];
+            const aboveTarget = sales - target;
+            return [label,
+                    (aboveTarget >= 0 ? '+' : '-') + formatNumber(Math.abs(aboveTarget)),
+                    aboveTarget >= 0 ? ABOVE_TARGET_COLOR : BELOW_TARGET_COLOR];
+        }
+
+        /**
          * Render daily bar chart: heading "Monthly Sales: November 2026", monthly total,
          * and current and previous month daily averages.
          */
@@ -1170,19 +1183,9 @@
                 return;
             }
 
-            // Monthly Target Pending = 60,000 - Monthly Total Sales.
-            // Target reached: green "+" (amount above target); not yet: red "-" (amount still to go).
-            const sales = typeof data.monthly_sales === 'number' ? data.monthly_sales : null;
-            const aboveTarget = sales === null ? null : sales - MONTHLY_SALES_TARGET;
-            const pendingCard = aboveTarget === null
-                ? ['Monthly Target Pending', '-']
-                : ['Monthly Target Pending',
-                   (aboveTarget >= 0 ? '+' : '-') + formatNumber(Math.abs(aboveTarget)),
-                   aboveTarget >= 0 ? ABOVE_TARGET_COLOR : BELOW_TARGET_COLOR];
-
             renderStats('daily-stats', [
                 ['Monthly Total Sales', valueOrDash(data.monthly_sales)],
-                pendingCard,
+                targetPendingCard('Monthly Target Pending', data.monthly_sales, MONTHLY_SALES_TARGET),
                 ['Current Month Daily Average Sales', valueOrDash(data.current_month_daily_average)],
                 ['Previous Month Daily Average Sales', valueOrDash(data.previous_month_daily_average)],
             ]);
@@ -1267,6 +1270,8 @@
 
             renderStats('yearly-stats', [
                 ['Year Total Sales', valueOrDash(data.year_total_sales)],
+                // Yearly Target Pending = (60,000 x 12) - Yearly Total Sales
+                targetPendingCard('Yearly Target Pending', data.year_total_sales, MONTHLY_SALES_TARGET * 12),
                 ['Average Monthly Sales', valueOrDash(data.average_monthly_sales)],
                 ['Current Year Daily Average Sales', valueOrDash(data.year_daily_average)],
             ]);
