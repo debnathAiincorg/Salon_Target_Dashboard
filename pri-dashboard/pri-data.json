@@ -1,6 +1,6 @@
 {
- "last_updated": "12 December 2026, 6:00 PM IST",
- "checked_at": "2026-12-12T12:30:13Z",
+ "last_updated": "12 December 2026, 7:00 PM IST",
+ "checked_at": "2026-12-12T13:30:12Z",
  "today": "2026-12-12",
  "yesterday": "2026-12-11",
  "group": {
@@ -336,8 +336,8 @@
     "backlog_to_sprint": 0,
     "to_other_sprint": 1,
     "prev_sprint_incomplete": 139,
-    "moved_same_sprint": 19,
-    "moved_other_sprint": 15,
+    "moved_same_sprint": 28,
+    "moved_other_sprint": 28,
     "pct": 24
    },
    {
@@ -350,7 +350,7 @@
     "backlog_to_sprint": 0,
     "to_other_sprint": 59,
     "prev_sprint_incomplete": 233,
-    "moved_same_sprint": 13,
+    "moved_same_sprint": 14,
     "moved_other_sprint": 28,
     "pct": 12
    },
@@ -433,8 +433,8 @@
    "backlog_to_sprint": 0,
    "to_other_sprint": 71,
    "prev_sprint_incomplete": 946,
-   "moved_same_sprint": 61,
-   "moved_other_sprint": 66,
+   "moved_same_sprint": 71,
+   "moved_other_sprint": 79,
    "pct": 10
   }
  },
