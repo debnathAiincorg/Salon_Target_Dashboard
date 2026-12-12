@@ -465,6 +465,11 @@
             gap: 12px;
         }
 
+        /* Monthly page has four KPI cards */
+        #daily-stats {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+
         .kpi-card {
             min-width: 0;
             display: flex;
@@ -898,6 +903,14 @@
         const REFERENCE_LINE_COLOR = '#f17777';
         const ABOVE_TARGET_COLOR = '#1e9e4a';  // green
         const BELOW_TARGET_COLOR = '#e03131';  // red
+        const MID_DAY_COLOR = '#f2b705';  // yellow
+        const MONTHLY_SALES_TARGET = 60000;  // Monthly page: "Monthly Target Pending" card
+        // Monthly page bars: red below 1,000, yellow from 1,000 to 1,999, green from 2,000
+        function dailyBarColor(amount) {
+            if (amount < 1000) return BELOW_TARGET_COLOR;
+            if (amount < 2000) return MID_DAY_COLOR;
+            return ABOVE_TARGET_COLOR;
+        }
         const IST_OFFSET_MS = 5.5 * 60 * 60 * 1000;  // India has no daylight saving
         const UPDATE_DUE_HOUR_IST = 0;  // From midnight (a new day) the data counts as pending until the next refresh
         const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July',
@@ -924,12 +937,13 @@
 
         /**
          * Fill a chart's stats block with one KPI card per [label, value] pair.
-         * Values are numbers (formatted) or strings (shown as-is).
+         * Values are numbers (formatted) or strings (shown as-is). An optional third
+         * item colours the value, e.g. ['Label', '+1,200', ABOVE_TARGET_COLOR].
          */
         function renderStats(elementId, stats) {
             const element = document.getElementById(elementId);
             element.innerHTML = '';
-            for (const [label, value] of stats) {
+            for (const [label, value, color] of stats) {
                 const card = document.createElement('div');
                 card.className = 'kpi-card';
                 const labelEl = document.createElement('span');
@@ -939,6 +953,7 @@
                 const valueEl = document.createElement('span');
                 valueEl.className = 'kpi-value';
                 valueEl.textContent = typeof value === 'number' ? formatNumber(value) : value;
+                if (color) valueEl.style.color = color;
                 card.append(labelEl, valueEl);
                 element.appendChild(card);
             }
@@ -994,7 +1009,7 @@
          * secondLabels, if given, adds a signed difference under the main label of each bar:
          * "+1,348" in green or "-10,492" in red (hidden when bars are too thin to fit two labels).
          */
-        function createBarChart(canvasId, labels, values, { showXLabels, suggestedMax, extraDatasets = [], secondLabels = null, valueColor = VALUE_COLOR }) {
+        function createBarChart(canvasId, labels, values, { showXLabels, suggestedMax, extraDatasets = [], secondLabels = null, valueColor = VALUE_COLOR, barColors = BAR_COLOR }) {
             const ctx = document.getElementById(canvasId).getContext('2d');
             const isThin = chart => barWidth(chart) < 40;
             const showSecond = chart => secondLabels !== null && !isThin(chart);
@@ -1052,8 +1067,9 @@
                         {
                             label: 'Sales',
                             data: values,
-                            backgroundColor: BAR_COLOR,
-                            borderColor: BAR_COLOR,
+                            // One colour for all bars, or a list with one colour per bar
+                            backgroundColor: barColors,
+                            borderColor: barColors,
                             borderWidth: 0,
                         }
                     ]
@@ -1154,8 +1170,19 @@
                 return;
             }
 
+            // Monthly Target Pending = 60,000 - Monthly Total Sales.
+            // Target reached: green "+" (amount above target); not yet: red "-" (amount still to go).
+            const sales = typeof data.monthly_sales === 'number' ? data.monthly_sales : null;
+            const aboveTarget = sales === null ? null : sales - MONTHLY_SALES_TARGET;
+            const pendingCard = aboveTarget === null
+                ? ['Monthly Target Pending', '-']
+                : ['Monthly Target Pending',
+                   (aboveTarget >= 0 ? '+' : '-') + formatNumber(Math.abs(aboveTarget)),
+                   aboveTarget >= 0 ? ABOVE_TARGET_COLOR : BELOW_TARGET_COLOR];
+
             renderStats('daily-stats', [
                 ['Monthly Total Sales', valueOrDash(data.monthly_sales)],
+                pendingCard,
                 ['Current Month Daily Average Sales', valueOrDash(data.current_month_daily_average)],
                 ['Previous Month Daily Average Sales', valueOrDash(data.previous_month_daily_average)],
             ]);
@@ -1167,10 +1194,11 @@
 
             // Day of the month under each bar, e.g. "November 3" -> "3"
             const days = data.daily_chart_data.map(d => d.date.split(' ').pop());
-            const sales = data.daily_chart_data.map(d => d.daily_sales);
+            const dailySales = data.daily_chart_data.map(d => d.daily_sales);
 
-            dailyChart = createBarChart('daily-sales-chart', days, sales, {
+            dailyChart = createBarChart('daily-sales-chart', days, dailySales, {
                 showXLabels: true,
+                barColors: dailySales.map(dailyBarColor),
             });
         }
 
