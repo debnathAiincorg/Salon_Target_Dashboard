@@ -1,5 +1,5 @@
 {
-  "last_updated": "12 December 2026, 10:01 AM IST",
+  "last_updated": "12 December 2026, 3:01 PM IST",
   "source": "Tanishq (tanishq.co.in gold rate page)",
   "unit": "INR per gram",
   "chart_days": 31,
@@ -378,9 +378,9 @@
     {
       "date": "2026-12-12",
       "source": "https://www.tanishq.co.in/gold-rate.html",
-      "22k": 11830.0,
-      "24k": 12905.0,
-      "18k": 9679.0
+      "22k": 11915.0,
+      "24k": 12998.0,
+      "18k": 9749.0
     }
   ],
   "articles_read": [
@@ -408,5 +408,5 @@
   ],
   "mia_checked_at": "2026-11-30T17:32:14+05:30",
   "mia_error": "could not read https://www.miabytanishq.com/en_IN/gold-rate-today: curl: (22) The requested URL returned error: 403",
-  "tanishq_page_checked_at": "2026-12-12T10:01:43+05:30"
+  "tanishq_page_checked_at": "2026-12-12T15:01:21+05:30"
 }
