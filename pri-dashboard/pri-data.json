@@ -1,6 +1,6 @@
 {
- "last_updated": "12 December 2026, 7:00 PM IST",
- "checked_at": "2026-12-12T13:30:12Z",
+ "last_updated": "12 December 2026, 8:00 PM IST",
+ "checked_at": "2026-12-12T14:30:14Z",
  "today": "2026-12-12",
  "yesterday": "2026-12-11",
  "group": {
@@ -350,7 +350,7 @@
     "backlog_to_sprint": 0,
     "to_other_sprint": 59,
     "prev_sprint_incomplete": 233,
-    "moved_same_sprint": 14,
+    "moved_same_sprint": 15,
     "moved_other_sprint": 28,
     "pct": 12
    },
@@ -433,7 +433,7 @@
    "backlog_to_sprint": 0,
    "to_other_sprint": 71,
    "prev_sprint_incomplete": 946,
-   "moved_same_sprint": 71,
+   "moved_same_sprint": 72,
    "moved_other_sprint": 79,
    "pct": 10
   }
