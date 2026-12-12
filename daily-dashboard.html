@@ -966,11 +966,13 @@
         const BELOW_TARGET_COLOR = '#e03131';  // red
         const MID_DAY_COLOR = '#f2b705';  // yellow
         const MONTHLY_SALES_TARGET = 60000;  // Monthly page: "Monthly Target Pending" card
-        // Monthly page bars: red below 1,000, yellow from 1,000 to 1,999, green from 2,000
+        const TOP_DAY_COLOR = '#8e44ad';  // purple
+        // Monthly page bars: red below 1,000, yellow 1,000-1,999, green 2,000-2,999, purple from 3,000
         function dailyBarColor(amount) {
             if (amount < 1000) return BELOW_TARGET_COLOR;
             if (amount < 2000) return MID_DAY_COLOR;
-            return ABOVE_TARGET_COLOR;
+            if (amount < 3000) return ABOVE_TARGET_COLOR;
+            return TOP_DAY_COLOR;
         }
         const IST_OFFSET_MS = 5.5 * 60 * 60 * 1000;  // India has no daylight saving
         const UPDATE_DUE_HOUR_IST = 0;  // From midnight (a new day) the data counts as pending until the next refresh
