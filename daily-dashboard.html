@@ -492,47 +492,24 @@
             gap: 12px;
         }
 
-        /* PRI Group: one summary bar (completed, planned, completion) instead of three KPI cards.
-           The bar fills from the left up to the completion %. */
+        /* PRI Group: a small bar chart (completed, planned, completion %) instead of three KPI cards */
         #pri-group-stats {
             display: block;
         }
 
-        .pri-summary-bar {
+        .pri-summary-chart {
             position: relative;
-            overflow: hidden;
+            height: 150px;
             background-color: #fff;
             border: 1px solid #ddd0fa;
             border-left: 4px solid #7c5cd6;  /* purple, like the PRI KPI cards */
             border-radius: 8px;
-        }
-
-        .pri-summary-bar .pri-summary-fill {
-            position: absolute;
-            inset: 0 auto 0 0;
-            opacity: 0.22;
-        }
-
-        .pri-summary-bar .pri-summary-items {
-            position: relative;
-            display: flex;
-            justify-content: space-around;
-            gap: 16px;
-            padding: 10px 14px;
-            font-size: 24px;
-            color: #555;
-        }
-
-        .pri-summary-bar b {
-            color: #000;
-            margin-left: 8px;
+            padding: 6px 10px;
         }
 
         @media (max-width: 900px) {
-            .pri-summary-bar .pri-summary-items {
-                font-size: 13px;
-                padding: 5px 8px;
-                gap: 8px;
+            .pri-summary-chart {
+                height: 100px;
             }
         }
 
@@ -1780,18 +1757,59 @@
             ]);
         }
 
-        /** PRI Group: completed, planned and completion in one bar, filled up to the completion %. */
+        /**
+         * PRI Group: Tasks completed, Tasks planned and Completion as one horizontal bar chart.
+         * Completed and planned share one scale (task counts); completion has its own 0-100% scale.
+         */
         function priSummaryBar(id, team) {
-            const pct = team && team.pct != null ? team.pct : null;
-            const item = (label, value) => '<span>' + label + '<b>' + priEscape(value) + '</b></span>';
-            document.getElementById(id).innerHTML =
-                '<div class="pri-summary-bar">' +
-                (pct != null ? '<div class="pri-summary-fill" style="width:' + Math.min(pct, 100) + '%;background:' + priPctColor(pct) + '"></div>' : '') +
-                '<div class="pri-summary-items">' +
-                item('Tasks completed', team ? formatNumber(team.completed) : '-') +
-                item('Tasks planned', team ? formatNumber(team.planned) : '-') +
-                item('Completion', pct != null ? pct + '%' : '-') +
-                '</div></div>';
+            const box = document.getElementById(id);
+            let canvas = box.querySelector('canvas');
+            if (!canvas) {
+                box.innerHTML = '<div class="pri-summary-chart"><canvas></canvas></div>';
+                canvas = box.querySelector('canvas');
+            }
+            const old = window.Chart ? Chart.getChart(canvas) : null;
+            if (old) old.destroy();
+            if (!window.Chart) return;
+
+            const completed = team ? team.completed : 0;
+            const planned = team ? team.planned : 0;
+            const pct = team && team.pct != null ? team.pct : 0;
+            const labels = ['Tasks completed', 'Tasks planned', 'Completion'];
+            new Chart(canvas.getContext('2d'), {
+                type: 'bar',
+                data: {
+                    labels,
+                    datasets: [
+                        { data: [completed, planned, null], xAxisID: 'count',
+                          backgroundColor: ['#7c5cd6', '#d6ccf5', 'transparent'], borderRadius: 4 },
+                        { data: [null, null, pct], xAxisID: 'percent',
+                          backgroundColor: priPctColor(pct), borderRadius: 4 },
+                    ],
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true, maintainAspectRatio: false, animation: false,
+                    datasets: { bar: { grouped: false, barPercentage: 0.8, categoryPercentage: 0.9 } },
+                    layout: { padding: { right: 60 } },
+                    scales: {
+                        count: { type: 'linear', position: 'bottom', beginAtZero: true, display: false,
+                                 suggestedMax: Math.max(planned, completed, 1) },
+                        percent: { type: 'linear', position: 'top', min: 0, max: 100, display: false },
+                        y: { grid: { display: false }, ticks: { font: { size: 16 }, color: '#555' } },
+                    },
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: { enabled: false },
+                        datalabels: {
+                            anchor: 'end', align: 'end', clamp: true,
+                            color: '#000', font: { weight: 'bold', size: 16 },
+                            formatter: (v, ctx) => v == null ? '' : ctx.datasetIndex === 1 ? v + '%' : formatNumber(v),
+                        },
+                    },
+                },
+                plugins: window.ChartDataLabels ? [ChartDataLabels] : [],
+            });
         }
 
         /** A table page (Group, Week, Sprint, Month): a row per employee and the team total. */
