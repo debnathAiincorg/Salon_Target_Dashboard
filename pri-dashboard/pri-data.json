@@ -1,6 +1,6 @@
 {
- "last_updated": "12 December 2026, 2:00 PM IST",
- "checked_at": "2026-12-12T09:54:44Z",
+ "last_updated": "12 December 2026, 4:00 PM IST",
+ "checked_at": "2026-12-12T10:30:09Z",
  "today": "2026-12-12",
  "yesterday": "2026-12-11",
  "group": {
@@ -54,9 +54,9 @@
     "id": "4",
     "name": "Debrup Mondal",
     "completed": 3,
-    "planned": 114,
+    "planned": 113,
     "carried_in": 120,
-    "carried_out": 111,
+    "carried_out": 110,
     "backlog_to_sprint": 0,
     "to_other_sprint": 9,
     "prev_sprint_incomplete": 0,
@@ -82,9 +82,9 @@
     "id": "6",
     "name": "Pradip Ray",
     "completed": 1,
-    "planned": 32,
+    "planned": 33,
     "carried_in": 19,
-    "carried_out": 31,
+    "carried_out": 32,
     "backlog_to_sprint": 0,
     "to_other_sprint": 1,
     "prev_sprint_incomplete": 0,
@@ -343,16 +343,16 @@
    {
     "id": "4",
     "name": "Debrup Mondal",
-    "completed": 42,
-    "planned": 373,
-    "carried_in": 331,
-    "carried_out": 331,
+    "completed": 44,
+    "planned": 374,
+    "carried_in": 330,
+    "carried_out": 330,
     "backlog_to_sprint": 0,
     "to_other_sprint": 36,
-    "prev_sprint_incomplete": 236,
-    "moved_same_sprint": 8,
-    "moved_other_sprint": 23,
-    "pct": 11
+    "prev_sprint_incomplete": 235,
+    "moved_same_sprint": 9,
+    "moved_other_sprint": 28,
+    "pct": 12
    },
    {
     "id": "5",
@@ -372,12 +372,12 @@
     "id": "6",
     "name": "Pradip Ray",
     "completed": 20,
-    "planned": 87,
-    "carried_in": 67,
-    "carried_out": 67,
+    "planned": 88,
+    "carried_in": 68,
+    "carried_out": 68,
     "backlog_to_sprint": 0,
     "to_other_sprint": 8,
-    "prev_sprint_incomplete": 34,
+    "prev_sprint_incomplete": 35,
     "moved_same_sprint": 28,
     "moved_other_sprint": 11,
     "pct": 23
@@ -426,15 +426,15 @@
    }
   ],
   "team": {
-   "completed": 121,
-   "planned": 1259,
+   "completed": 123,
+   "planned": 1261,
    "carried_in": 1138,
    "carried_out": 1138,
    "backlog_to_sprint": 0,
    "to_other_sprint": 45,
    "prev_sprint_incomplete": 946,
-   "moved_same_sprint": 55,
-   "moved_other_sprint": 49,
+   "moved_same_sprint": 56,
+   "moved_other_sprint": 54,
    "pct": 10
   }
  },
@@ -489,9 +489,9 @@
     "id": "4",
     "name": "Debrup Mondal",
     "completed": 6,
-    "planned": 337,
+    "planned": 336,
     "carried_in": 220,
-    "carried_out": 331,
+    "carried_out": 330,
     "backlog_to_sprint": 0,
     "to_other_sprint": 11,
     "prev_sprint_incomplete": 0,
@@ -517,9 +517,9 @@
     "id": "6",
     "name": "Pradip Ray",
     "completed": 12,
-    "planned": 79,
+    "planned": 80,
     "carried_in": 36,
-    "carried_out": 67,
+    "carried_out": 68,
     "backlog_to_sprint": 0,
     "to_other_sprint": 7,
     "prev_sprint_incomplete": 0,
@@ -949,9 +949,9 @@
    "name": "Debrup Mondal",
    "yesterday": {
     "completed": 3,
-    "planned": 114,
+    "planned": 113,
     "carried_in": 120,
-    "carried_out": 111,
+    "carried_out": 110,
     "backlog_to_sprint": 0,
     "to_other_sprint": 9,
     "prev_sprint_incomplete": 0,
@@ -1014,7 +1014,7 @@
      "date": "2026-12-11",
      "label": "11 Dec",
      "completed": 3,
-     "planned": 114
+     "planned": 113
     }
    ]
   },
@@ -1084,9 +1084,9 @@
    "name": "Pradip Ray",
    "yesterday": {
     "completed": 1,
-    "planned": 32,
+    "planned": 33,
     "carried_in": 19,
-    "carried_out": 31,
+    "carried_out": 32,
     "backlog_to_sprint": 0,
     "to_other_sprint": 1,
     "prev_sprint_incomplete": 0,
@@ -1141,7 +1141,7 @@
      "date": "2026-12-11",
      "label": "11 Dec",
      "completed": 1,
-     "planned": 32
+     "planned": 33
     }
    ]
   },
