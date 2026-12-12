@@ -1322,11 +1322,7 @@
             const history = (data && data.history) || [];
             document.getElementById('gold-rate-chart').parentElement.classList.toggle('chart-empty', history.length === 0);
             if (history.length === 0) {
-                renderStats('gold-stats', [
-                    ['24 Karat (per gram)', '-'],
-                    ['22 Karat (per gram)', '-'],
-                    ['18 Karat (per gram)', '-'],
-                ]);
+                renderStats('gold-stats', [['22 Karat (per gram)', '-']]);
                 return;
             }
 
@@ -1352,7 +1348,8 @@
                 return lastKnown ? { ...lastKnown, date: day, reported: false, fromDate: lastKnown.date } : null;
             });
             const latest = history[history.length - 1];  // latest real report
-            renderStats('gold-stats', ['24k', '22k', '18k'].map(key =>
+            // Only the 22K card is shown (24K and 18K cards removed on request)
+            renderStats('gold-stats', ['22k'].map(key =>
                 // The date of the latest reported rate (not always today)
                 [`${GOLD_VARIANTS[key].label} on ${shortDate(latest.date)} (per gram)`, formatRupees(latest[key])]));
 
