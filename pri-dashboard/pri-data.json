@@ -1,6 +1,6 @@
 {
- "last_updated": "12 December 2026, 12:00 PM IST",
- "checked_at": "2026-12-12T06:30:15Z",
+ "last_updated": "12 December 2026, 1:00 PM IST",
+ "checked_at": "2026-12-12T07:30:10Z",
  "today": "2026-12-12",
  "yesterday": "2026-12-11",
  "group": {
@@ -40,29 +40,29 @@
     "id": "1",
     "name": "Debnath Paul",
     "completed": 44,
-    "planned": 80,
-    "carried_in": 49,
-    "carried_out": 36,
+    "planned": 101,
+    "carried_in": 65,
+    "carried_out": 57,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 13,
-    "pct": 55
+    "pct": 44
    },
    {
     "id": "4",
     "name": "Debrup Mondal",
     "completed": 3,
-    "planned": 135,
-    "carried_in": 136,
-    "carried_out": 132,
+    "planned": 114,
+    "carried_in": 120,
+    "carried_out": 111,
     "backlog_to_sprint": 0,
     "to_other_sprint": 9,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 2,
     "moved_other_sprint": 17,
-    "pct": 2
+    "pct": 3
    },
    {
     "id": "5",
@@ -330,29 +330,29 @@
     "id": "1",
     "name": "Debnath Paul",
     "completed": 56,
-    "planned": 176,
-    "carried_in": 120,
-    "carried_out": 120,
+    "planned": 229,
+    "carried_in": 173,
+    "carried_out": 173,
     "backlog_to_sprint": 0,
     "to_other_sprint": 1,
-    "prev_sprint_incomplete": 118,
+    "prev_sprint_incomplete": 139,
     "moved_same_sprint": 19,
     "moved_other_sprint": 15,
-    "pct": 32
+    "pct": 24
    },
    {
     "id": "4",
     "name": "Debrup Mondal",
-    "completed": 36,
-    "planned": 420,
-    "carried_in": 384,
-    "carried_out": 384,
+    "completed": 42,
+    "planned": 373,
+    "carried_in": 331,
+    "carried_out": 331,
     "backlog_to_sprint": 0,
-    "to_other_sprint": 16,
-    "prev_sprint_incomplete": 257,
-    "moved_same_sprint": 7,
-    "moved_other_sprint": 22,
-    "pct": 9
+    "to_other_sprint": 36,
+    "prev_sprint_incomplete": 236,
+    "moved_same_sprint": 8,
+    "moved_other_sprint": 23,
+    "pct": 11
    },
    {
     "id": "5",
@@ -378,7 +378,7 @@
     "backlog_to_sprint": 0,
     "to_other_sprint": 7,
     "prev_sprint_incomplete": 34,
-    "moved_same_sprint": 26,
+    "moved_same_sprint": 28,
     "moved_other_sprint": 11,
     "pct": 23
    },
@@ -426,16 +426,16 @@
    }
   ],
   "team": {
-   "completed": 115,
-   "planned": 1253,
+   "completed": 121,
+   "planned": 1259,
    "carried_in": 1138,
    "carried_out": 1138,
    "backlog_to_sprint": 0,
-   "to_other_sprint": 24,
+   "to_other_sprint": 44,
    "prev_sprint_incomplete": 946,
-   "moved_same_sprint": 52,
-   "moved_other_sprint": 48,
-   "pct": 9
+   "moved_same_sprint": 55,
+   "moved_other_sprint": 49,
+   "pct": 10
   }
  },
  "sprint": {
@@ -475,23 +475,23 @@
     "id": "1",
     "name": "Debnath Paul",
     "completed": 56,
-    "planned": 176,
-    "carried_in": 84,
-    "carried_out": 120,
+    "planned": 229,
+    "carried_in": 116,
+    "carried_out": 173,
     "backlog_to_sprint": 0,
     "to_other_sprint": 1,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 13,
     "moved_other_sprint": 15,
-    "pct": 32
+    "pct": 24
    },
    {
     "id": "4",
     "name": "Debrup Mondal",
     "completed": 6,
-    "planned": 390,
-    "carried_in": 252,
-    "carried_out": 384,
+    "planned": 337,
+    "carried_in": 220,
+    "carried_out": 331,
     "backlog_to_sprint": 0,
     "to_other_sprint": 11,
     "prev_sprint_incomplete": 0,
@@ -711,15 +711,15 @@
    "name": "Debnath Paul",
    "yesterday": {
     "completed": 44,
-    "planned": 80,
-    "carried_in": 49,
-    "carried_out": 36,
+    "planned": 101,
+    "carried_in": 65,
+    "carried_out": 57,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 13,
-    "pct": 55
+    "pct": 44
    },
    "done_tasks": [
     {
@@ -928,19 +928,19 @@
      "date": "2026-12-09",
      "label": "9 Dec",
      "completed": 12,
-     "planned": 47
+     "planned": 63
     },
     {
      "date": "2026-12-10",
      "label": "10 Dec",
      "completed": 0,
-     "planned": 49
+     "planned": 65
     },
     {
      "date": "2026-12-11",
      "label": "11 Dec",
      "completed": 44,
-     "planned": 80
+     "planned": 101
     }
    ]
   },
@@ -949,15 +949,15 @@
    "name": "Debrup Mondal",
    "yesterday": {
     "completed": 3,
-    "planned": 135,
-    "carried_in": 136,
-    "carried_out": 132,
+    "planned": 114,
+    "carried_in": 120,
+    "carried_out": 111,
     "backlog_to_sprint": 0,
     "to_other_sprint": 9,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 2,
     "moved_other_sprint": 17,
-    "pct": 2
+    "pct": 3
    },
    "done_tasks": [
     {
@@ -1002,19 +1002,19 @@
      "date": "2026-12-09",
      "label": "9 Dec",
      "completed": 1,
-     "planned": 117
+     "planned": 101
     },
     {
      "date": "2026-12-10",
      "label": "10 Dec",
      "completed": 0,
-     "planned": 136
+     "planned": 120
     },
     {
      "date": "2026-12-11",
      "label": "11 Dec",
      "completed": 3,
-     "planned": 135
+     "planned": 114
     }
    ]
   },
