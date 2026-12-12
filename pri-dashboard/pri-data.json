@@ -1,6 +1,6 @@
 {
- "last_updated": "12 December 2026, 10:00 AM IST",
- "checked_at": "2026-12-12T04:30:32Z",
+ "last_updated": "12 December 2026, 11:00 AM IST",
+ "checked_at": "2026-12-12T05:30:13Z",
  "today": "2026-12-12",
  "yesterday": "2026-12-11",
  "group": {
@@ -336,7 +336,7 @@
     "backlog_to_sprint": 0,
     "to_other_sprint": 1,
     "prev_sprint_incomplete": 118,
-    "moved_same_sprint": 18,
+    "moved_same_sprint": 19,
     "moved_other_sprint": 15,
     "pct": 32
    },
@@ -348,17 +348,17 @@
     "carried_in": 384,
     "carried_out": 384,
     "backlog_to_sprint": 0,
-    "to_other_sprint": 11,
+    "to_other_sprint": 16,
     "prev_sprint_incomplete": 257,
-    "moved_same_sprint": 6,
-    "moved_other_sprint": 18,
+    "moved_same_sprint": 7,
+    "moved_other_sprint": 21,
     "pct": 8
    },
    {
     "id": "5",
     "name": "Madhuparna Naskar",
-    "completed": 2,
-    "planned": 122,
+    "completed": 3,
+    "planned": 123,
     "carried_in": 120,
     "carried_out": 120,
     "backlog_to_sprint": 0,
@@ -426,15 +426,15 @@
    }
   ],
   "team": {
-   "completed": 112,
-   "planned": 1250,
+   "completed": 113,
+   "planned": 1251,
    "carried_in": 1138,
    "carried_out": 1138,
    "backlog_to_sprint": 0,
-   "to_other_sprint": 19,
+   "to_other_sprint": 24,
    "prev_sprint_incomplete": 946,
-   "moved_same_sprint": 50,
-   "moved_other_sprint": 44,
+   "moved_same_sprint": 52,
+   "moved_other_sprint": 47,
    "pct": 9
   }
  },
