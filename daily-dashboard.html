@@ -965,13 +965,11 @@
         const ABOVE_TARGET_COLOR = '#1e9e4a';  // green
         const BELOW_TARGET_COLOR = '#e03131';  // red
         const MID_DAY_COLOR = '#f2b705';  // yellow
-        const GOOD_DAY_COLOR = '#8e44ad';  // purple
         const MONTHLY_SALES_TARGET = 60000;  // Monthly page: "Monthly Target Pending" card
-        // Monthly page bars: red below 1,000, yellow 1,000-1,999, purple 2,000-2,999, green from 3,000
+        // Monthly page bars: red below 1,000, yellow from 1,000 to 1,999, green from 2,000
         function dailyBarColor(amount) {
             if (amount < 1000) return BELOW_TARGET_COLOR;
             if (amount < 2000) return MID_DAY_COLOR;
-            if (amount < 3000) return GOOD_DAY_COLOR;
             return ABOVE_TARGET_COLOR;
         }
         const IST_OFFSET_MS = 5.5 * 60 * 60 * 1000;  // India has no daylight saving
