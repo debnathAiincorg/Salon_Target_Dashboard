@@ -10,6 +10,33 @@
     <!-- Chart.js Data Labels Plugin -->
     <script defer src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
 
+    <script>
+        /*
+         * Refresh on another page: show that page from the very first paint.
+         * Runs in <head>, before any page is drawn (an inline script blocks the parser until it
+         * finishes). It adds a temporary style that shows only the remembered page and turns
+         * off the fade between pages, so Salon · Monthly (the page marked "active" in the HTML)
+         * never appears, not even for a fraction of a second. The page switch itself is done
+         * by the script after </main>; the main script removes this style on its first switch.
+         */
+        (function () {
+            try {
+                const saved = sessionStorage.getItem('dashboard-current-slide');
+                if (!saved || !/^[\w .·-]+\/[\w .·-]+$/.test(saved)) return;
+                const [group, name] = saved.split('/');
+                const style = document.createElement('style');
+                style.id = 'restore-slide-style';
+                style.textContent =
+                    '.chart-card, .chart-card.active { transition: none !important; }' +
+                    '.chart-card.active { opacity: 0 !important; visibility: hidden !important; }' +
+                    `.chart-card[data-group="${group}"][data-slide-name="${name}"] { opacity: 1 !important; visibility: visible !important; }`;
+                document.head.appendChild(style);
+            } catch (error) {
+                // Storage blocked: the page simply starts at Salon · Monthly
+            }
+        })();
+    </script>
+
     <style>
         * {
             margin: 0;
@@ -887,7 +914,12 @@
                 if (!saved) return;
                 const slides = Array.from(document.querySelectorAll('.chart-card'));
                 const target = slides.find(s => `${s.dataset.group}/${s.dataset.slideName}` === saved);
-                if (!target) return;
+                if (!target) {
+                    // Saved page no longer exists: drop the head style so Salon · Monthly shows
+                    const style = document.getElementById('restore-slide-style');
+                    if (style) style.remove();
+                    return;
+                }
                 for (const slide of slides) {
                     slide.classList.toggle('active', slide === target);
                     slide.setAttribute('aria-hidden', String(slide !== target));
@@ -1889,6 +1921,12 @@
                 slide.classList.toggle('active', isActive);
                 slide.setAttribute('aria-hidden', String(!isActive));
             });
+            // First switch after a refresh: the classes now match the remembered page, so the
+            // temporary style from <head> can go and the normal fade between pages returns
+            const restoreStyle = document.getElementById('restore-slide-style');
+            if (restoreStyle) {
+                restoreStyle.remove();
+            }
             rotation.tabs.forEach((tab, i) => {
                 tab.setAttribute('aria-current', String(i === rotation.index));
             });
