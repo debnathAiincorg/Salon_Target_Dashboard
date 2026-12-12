@@ -1820,6 +1820,36 @@
             return rotation.isPlaying && !rotation.isUserActive && !document.hidden;
         }
 
+        /*
+         * Remember the page on screen for this browser tab, so a refresh (F5, Ctrl+F5 or the
+         * automatic reload after an update) comes back to the same page, not Salon · Monthly.
+         * Saved as "Group/Page name", e.g. "Gold/Rate trends", so it still works if pages
+         * are added or reordered.
+         */
+        const SLIDE_STORAGE_KEY = 'dashboard-current-slide';
+
+        function slideKey(slide) {
+            return `${slide.dataset.group}/${slide.dataset.slideName}`;
+        }
+
+        function rememberSlide(slide) {
+            try {
+                sessionStorage.setItem(SLIDE_STORAGE_KEY, slideKey(slide));
+            } catch (error) {
+                // Storage blocked (e.g. strict privacy mode): refresh just starts at the first page
+            }
+        }
+
+        function rememberedSlideIndex() {
+            try {
+                const saved = sessionStorage.getItem(SLIDE_STORAGE_KEY);
+                const index = rotation.slides.findIndex(slide => slideKey(slide) === saved);
+                return index >= 0 ? index : 0;
+            } catch (error) {
+                return 0;
+            }
+        }
+
         /**
          * Show the chart at the given position (wraps around) and restart the timer.
          */
@@ -1838,6 +1868,7 @@
             // Nav bar: which dashboard and page is on screen
             const slide = rotation.slides[rotation.index];
             const group = slide.dataset.group;
+            rememberSlide(slide);
             document.querySelector('.app').dataset.group = group;
             document.getElementById('dashboard-name').textContent = `${group} · ${slide.dataset.slideName}`;
             renderNavStatus();
@@ -2037,7 +2068,8 @@
                 canvas.addEventListener('contextrestored', () => redrawChart(canvas));
             }
 
-            showSlide(0);
+            // After a refresh, return to the page that was on screen
+            showSlide(rememberedSlideIndex());
         }
 
         // Start fetching data now, while the deferred chart libraries are still downloading
