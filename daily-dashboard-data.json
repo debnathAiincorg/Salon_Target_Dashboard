@@ -1,10 +1,10 @@
 {
   "current_date_label": "14 December",
-  "current_week_sales": 18175,
+  "current_week_sales": 28002,
   "current_week_balance": 0,
   "remaining_days": 7,
   "previous_week_sales": 21654,
-  "monthly_sales": 38361,
+  "monthly_sales": 48188,
   "daily_chart_data": [
     {
       "date": "December 1",
@@ -49,6 +49,14 @@
     {
       "date": "December 11",
       "daily_sales": 2717
+    },
+    {
+      "date": "December 12",
+      "daily_sales": 4778
+    },
+    {
+      "date": "December 13",
+      "daily_sales": 5049
     }
   ],
   "weekly_chart_data": [
@@ -94,7 +102,7 @@
     },
     {
       "week": "7 Dec - 13 Dec",
-      "weekly_sales": 18175
+      "weekly_sales": 28002
     },
     {
       "week": "14 Dec - 20 Dec",
@@ -105,8 +113,8 @@
   "week_number": 51,
   "month_label": "December 2026",
   "current_week_daily_average": 0,
-  "previous_week_daily_average": 2596,
-  "current_month_daily_average": 2951,
+  "previous_week_daily_average": 4000,
+  "current_month_daily_average": 3707,
   "previous_month_daily_average": 2666,
-  "last_updated": "14 December 2026, 10:00 AM IST"
+  "last_updated": "14 December 2026, 11:00 AM IST"
 }
