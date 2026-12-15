@@ -1,8 +1,8 @@
 {
-  "current_date_label": "15 December",
+  "current_date_label": "16 December",
   "current_week_sales": 28002,
   "current_week_balance": 0,
-  "remaining_days": 6,
+  "remaining_days": 5,
   "previous_week_sales": 21654,
   "monthly_sales": 48188,
   "daily_chart_data": [
@@ -114,7 +114,7 @@
   "month_label": "December 2026",
   "current_week_daily_average": 0,
   "previous_week_daily_average": 4000,
-  "current_month_daily_average": 3442,
+  "current_month_daily_average": 3213,
   "previous_month_daily_average": 2666,
-  "last_updated": "15 December 2026, 11:00 PM IST"
+  "last_updated": "16 December 2026, 12:00 AM IST"
 }
