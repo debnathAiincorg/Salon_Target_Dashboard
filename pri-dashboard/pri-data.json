@@ -1,6 +1,6 @@
 {
- "last_updated": "19 December 2026, 12:00 AM IST",
- "checked_at": "2026-12-18T18:30:16Z",
+ "last_updated": "19 December 2026, 12:42 AM IST",
+ "checked_at": "2026-12-18T19:12:41Z",
  "today": "2026-12-19",
  "yesterday": "2026-12-18",
  "group": {
@@ -12,140 +12,140 @@
     "id": "2",
     "name": "Anurima Nath",
     "completed": 0,
-    "planned": 0,
+    "planned": 9,
     "carried_in": 9,
-    "carried_out": 0,
+    "carried_out": 9,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": null
+    "pct": 0
    },
    {
     "id": "3",
     "name": "Atreyee Majumder",
     "completed": 0,
-    "planned": 0,
+    "planned": 29,
     "carried_in": 29,
-    "carried_out": 0,
+    "carried_out": 29,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": null
+    "pct": 0
    },
    {
     "id": "1",
     "name": "Debnath Paul",
     "completed": 0,
-    "planned": 0,
+    "planned": 84,
     "carried_in": 84,
-    "carried_out": 0,
+    "carried_out": 84,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": null
+    "pct": 0
    },
    {
     "id": "4",
     "name": "Debrup Mondal",
     "completed": 0,
-    "planned": 0,
+    "planned": 131,
     "carried_in": 129,
-    "carried_out": 0,
+    "carried_out": 131,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": null
+    "pct": 0
    },
    {
     "id": "5",
     "name": "Madhuparna Naskar",
     "completed": 0,
-    "planned": 0,
+    "planned": 39,
     "carried_in": 39,
-    "carried_out": 0,
+    "carried_out": 39,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": null
+    "pct": 0
    },
    {
     "id": "6",
     "name": "Pradip Ray",
     "completed": 2,
-    "planned": 2,
+    "planned": 20,
     "carried_in": 30,
-    "carried_out": 0,
+    "carried_out": 18,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 14,
-    "pct": 100
+    "pct": 10
    },
    {
     "id": "7",
     "name": "Pratim Rath",
     "completed": 0,
-    "planned": 0,
+    "planned": 29,
     "carried_in": 29,
-    "carried_out": 0,
+    "carried_out": 29,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": null
+    "pct": 0
    },
    {
     "id": "9",
     "name": "Rahul Paul",
     "completed": 0,
-    "planned": 0,
+    "planned": 45,
     "carried_in": 45,
-    "carried_out": 0,
+    "carried_out": 45,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": null
+    "pct": 0
    },
    {
     "id": "8",
     "name": "Srijan Banerjee",
     "completed": 0,
-    "planned": 0,
+    "planned": 37,
     "carried_in": 37,
-    "carried_out": 0,
+    "carried_out": 37,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": null
+    "pct": 0
    }
   ],
   "team": {
    "completed": 2,
-   "planned": 2,
+   "planned": 423,
    "carried_in": 431,
-   "carried_out": 0,
+   "carried_out": 421,
    "backlog_to_sprint": 0,
    "to_other_sprint": 0,
    "prev_sprint_incomplete": 0,
    "moved_same_sprint": 0,
    "moved_other_sprint": 14,
-   "pct": 100
+   "pct": 0
   }
  },
  "week": {
@@ -302,12 +302,12 @@
     "id": "2",
     "name": "Anurima Nath",
     "completed": 0,
-    "planned": 81,
-    "carried_in": 81,
-    "carried_out": 81,
+    "planned": 90,
+    "carried_in": 90,
+    "carried_out": 90,
     "backlog_to_sprint": 0,
     "to_other_sprint": 1,
-    "prev_sprint_incomplete": 21,
+    "prev_sprint_incomplete": 42,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
     "pct": 0
@@ -316,12 +316,12 @@
     "id": "3",
     "name": "Atreyee Majumder",
     "completed": 0,
-    "planned": 261,
-    "carried_in": 261,
-    "carried_out": 261,
+    "planned": 290,
+    "carried_in": 290,
+    "carried_out": 290,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 89,
+    "prev_sprint_incomplete": 178,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
     "pct": 0
@@ -330,26 +330,26 @@
     "id": "1",
     "name": "Debnath Paul",
     "completed": 56,
-    "planned": 687,
-    "carried_in": 631,
-    "carried_out": 631,
+    "planned": 771,
+    "carried_in": 715,
+    "carried_out": 715,
     "backlog_to_sprint": 0,
     "to_other_sprint": 1,
-    "prev_sprint_incomplete": 139,
+    "prev_sprint_incomplete": 303,
     "moved_same_sprint": 28,
     "moved_other_sprint": 28,
-    "pct": 8
+    "pct": 7
    },
    {
     "id": "4",
     "name": "Debrup Mondal",
     "completed": 47,
-    "planned": 1046,
-    "carried_in": 999,
-    "carried_out": 999,
+    "planned": 1177,
+    "carried_in": 1130,
+    "carried_out": 1130,
     "backlog_to_sprint": 0,
     "to_other_sprint": 59,
-    "prev_sprint_incomplete": 233,
+    "prev_sprint_incomplete": 461,
     "moved_same_sprint": 19,
     "moved_other_sprint": 30,
     "pct": 4
@@ -358,12 +358,12 @@
     "id": "5",
     "name": "Madhuparna Naskar",
     "completed": 3,
-    "planned": 357,
-    "carried_in": 354,
-    "carried_out": 354,
+    "planned": 396,
+    "carried_in": 393,
+    "carried_out": 393,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 72,
+    "prev_sprint_incomplete": 143,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
     "pct": 1
@@ -372,26 +372,26 @@
     "id": "6",
     "name": "Pradip Ray",
     "completed": 29,
-    "planned": 227,
-    "carried_in": 198,
-    "carried_out": 198,
+    "planned": 245,
+    "carried_in": 216,
+    "carried_out": 216,
     "backlog_to_sprint": 0,
     "to_other_sprint": 13,
-    "prev_sprint_incomplete": 41,
+    "prev_sprint_incomplete": 107,
     "moved_same_sprint": 77,
     "moved_other_sprint": 50,
-    "pct": 13
+    "pct": 12
    },
    {
     "id": "7",
     "name": "Pratim Rath",
     "completed": 0,
-    "planned": 261,
-    "carried_in": 261,
-    "carried_out": 261,
+    "planned": 290,
+    "carried_in": 290,
+    "carried_out": 290,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 104,
+    "prev_sprint_incomplete": 208,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
     "pct": 0
@@ -400,12 +400,12 @@
     "id": "9",
     "name": "Rahul Paul",
     "completed": 0,
-    "planned": 405,
-    "carried_in": 405,
-    "carried_out": 405,
+    "planned": 450,
+    "carried_in": 450,
+    "carried_out": 450,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 147,
+    "prev_sprint_incomplete": 294,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
     "pct": 0
@@ -414,12 +414,12 @@
     "id": "8",
     "name": "Srijan Banerjee",
     "completed": 0,
-    "planned": 333,
-    "carried_in": 333,
-    "carried_out": 333,
+    "planned": 370,
+    "carried_in": 370,
+    "carried_out": 370,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 100,
+    "prev_sprint_incomplete": 200,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
     "pct": 0
@@ -427,29 +427,29 @@
   ],
   "team": {
    "completed": 135,
-   "planned": 3658,
-   "carried_in": 3523,
-   "carried_out": 3523,
+   "planned": 4079,
+   "carried_in": 3944,
+   "carried_out": 3944,
    "backlog_to_sprint": 0,
    "to_other_sprint": 74,
-   "prev_sprint_incomplete": 946,
+   "prev_sprint_incomplete": 1936,
    "moved_same_sprint": 124,
    "moved_other_sprint": 108,
-   "pct": 4
+   "pct": 3
   }
  },
  "sprint": {
-  "label": "Dec 7-2026 (7 Dec - 11 Dec)",
-  "start": "2026-12-07",
-  "end": "2026-12-11",
+  "label": "Dec 14-2026 (14 Dec - 18 Dec)",
+  "start": "2026-12-14",
+  "end": "2026-12-18",
   "rows": [
    {
     "id": "2",
     "name": "Anurima Nath",
     "completed": 0,
-    "planned": 27,
-    "carried_in": 18,
-    "carried_out": 27,
+    "planned": 45,
+    "carried_in": 45,
+    "carried_out": 45,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
@@ -461,9 +461,9 @@
     "id": "3",
     "name": "Atreyee Majumder",
     "completed": 0,
-    "planned": 87,
-    "carried_in": 58,
-    "carried_out": 87,
+    "planned": 145,
+    "carried_in": 145,
+    "carried_out": 145,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
@@ -474,66 +474,66 @@
    {
     "id": "1",
     "name": "Debnath Paul",
-    "completed": 56,
-    "planned": 229,
-    "carried_in": 116,
-    "carried_out": 173,
-    "backlog_to_sprint": 0,
-    "to_other_sprint": 1,
-    "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 13,
-    "moved_other_sprint": 15,
-    "pct": 24
-   },
-   {
-    "id": "4",
-    "name": "Debrup Mondal",
-    "completed": 6,
-    "planned": 336,
-    "carried_in": 220,
-    "carried_out": 330,
-    "backlog_to_sprint": 0,
-    "to_other_sprint": 11,
-    "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 5,
-    "moved_other_sprint": 18,
-    "pct": 2
-   },
-   {
-    "id": "5",
-    "name": "Madhuparna Naskar",
-    "completed": 2,
-    "planned": 122,
-    "carried_in": 80,
-    "carried_out": 120,
+    "completed": 0,
+    "planned": 411,
+    "carried_in": 395,
+    "carried_out": 411,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 2
+    "pct": 0
+   },
+   {
+    "id": "4",
+    "name": "Debrup Mondal",
+    "completed": 0,
+    "planned": 611,
+    "carried_in": 579,
+    "carried_out": 611,
+    "backlog_to_sprint": 0,
+    "to_other_sprint": 0,
+    "prev_sprint_incomplete": 0,
+    "moved_same_sprint": 0,
+    "moved_other_sprint": 0,
+    "pct": 0
+   },
+   {
+    "id": "5",
+    "name": "Madhuparna Naskar",
+    "completed": 0,
+    "planned": 195,
+    "carried_in": 195,
+    "carried_out": 195,
+    "backlog_to_sprint": 0,
+    "to_other_sprint": 0,
+    "prev_sprint_incomplete": 0,
+    "moved_same_sprint": 0,
+    "moved_other_sprint": 0,
+    "pct": 0
    },
    {
     "id": "6",
     "name": "Pradip Ray",
-    "completed": 12,
-    "planned": 80,
-    "carried_in": 36,
-    "carried_out": 68,
+    "completed": 7,
+    "planned": 107,
+    "carried_in": 107,
+    "carried_out": 100,
     "backlog_to_sprint": 0,
-    "to_other_sprint": 7,
+    "to_other_sprint": 3,
     "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 26,
-    "moved_other_sprint": 11,
-    "pct": 15
+    "moved_same_sprint": 48,
+    "moved_other_sprint": 28,
+    "pct": 7
    },
    {
     "id": "7",
     "name": "Pratim Rath",
     "completed": 0,
-    "planned": 87,
-    "carried_in": 58,
-    "carried_out": 87,
+    "planned": 145,
+    "carried_in": 145,
+    "carried_out": 145,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
@@ -545,9 +545,9 @@
     "id": "9",
     "name": "Rahul Paul",
     "completed": 0,
-    "planned": 135,
-    "carried_in": 90,
-    "carried_out": 135,
+    "planned": 225,
+    "carried_in": 225,
+    "carried_out": 225,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
@@ -559,9 +559,9 @@
     "id": "8",
     "name": "Srijan Banerjee",
     "completed": 0,
-    "planned": 111,
-    "carried_in": 74,
-    "carried_out": 111,
+    "planned": 185,
+    "carried_in": 185,
+    "carried_out": 185,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
@@ -571,16 +571,16 @@
    }
   ],
   "team": {
-   "completed": 76,
-   "planned": 1214,
-   "carried_in": 750,
-   "carried_out": 1138,
+   "completed": 7,
+   "planned": 2069,
+   "carried_in": 2021,
+   "carried_out": 2062,
    "backlog_to_sprint": 0,
-   "to_other_sprint": 19,
+   "to_other_sprint": 3,
    "prev_sprint_incomplete": 0,
-   "moved_same_sprint": 44,
-   "moved_other_sprint": 44,
-   "pct": 6
+   "moved_same_sprint": 48,
+   "moved_other_sprint": 28,
+   "pct": 0
   }
  },
  "individual": [
@@ -589,15 +589,15 @@
    "name": "Anurima Nath",
    "yesterday": {
     "completed": 0,
-    "planned": 0,
+    "planned": 9,
     "carried_in": 9,
-    "carried_out": 0,
+    "carried_out": 9,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": null
+    "pct": 0
    },
    "done_tasks": [],
    "last7": [
@@ -641,7 +641,7 @@
      "date": "2026-12-18",
      "label": "18 Dec",
      "completed": 0,
-     "planned": 0
+     "planned": 9
     }
    ]
   },
@@ -650,15 +650,15 @@
    "name": "Atreyee Majumder",
    "yesterday": {
     "completed": 0,
-    "planned": 0,
+    "planned": 29,
     "carried_in": 29,
-    "carried_out": 0,
+    "carried_out": 29,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": null
+    "pct": 0
    },
    "done_tasks": [],
    "last7": [
@@ -702,7 +702,7 @@
      "date": "2026-12-18",
      "label": "18 Dec",
      "completed": 0,
-     "planned": 0
+     "planned": 29
     }
    ]
   },
@@ -711,15 +711,15 @@
    "name": "Debnath Paul",
    "yesterday": {
     "completed": 0,
-    "planned": 0,
+    "planned": 84,
     "carried_in": 84,
-    "carried_out": 0,
+    "carried_out": 84,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": null
+    "pct": 0
    },
    "done_tasks": [],
    "last7": [
@@ -763,7 +763,7 @@
      "date": "2026-12-18",
      "label": "18 Dec",
      "completed": 0,
-     "planned": 0
+     "planned": 84
     }
    ]
   },
@@ -772,15 +772,15 @@
    "name": "Debrup Mondal",
    "yesterday": {
     "completed": 0,
-    "planned": 0,
+    "planned": 131,
     "carried_in": 129,
-    "carried_out": 0,
+    "carried_out": 131,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": null
+    "pct": 0
    },
    "done_tasks": [],
    "last7": [
@@ -824,7 +824,7 @@
      "date": "2026-12-18",
      "label": "18 Dec",
      "completed": 0,
-     "planned": 0
+     "planned": 131
     }
    ]
   },
@@ -833,15 +833,15 @@
    "name": "Madhuparna Naskar",
    "yesterday": {
     "completed": 0,
-    "planned": 0,
+    "planned": 39,
     "carried_in": 39,
-    "carried_out": 0,
+    "carried_out": 39,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": null
+    "pct": 0
    },
    "done_tasks": [],
    "last7": [
@@ -885,7 +885,7 @@
      "date": "2026-12-18",
      "label": "18 Dec",
      "completed": 0,
-     "planned": 0
+     "planned": 39
     }
    ]
   },
@@ -894,15 +894,15 @@
    "name": "Pradip Ray",
    "yesterday": {
     "completed": 2,
-    "planned": 2,
+    "planned": 20,
     "carried_in": 30,
-    "carried_out": 0,
+    "carried_out": 18,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 14,
-    "pct": 100
+    "pct": 10
    },
    "done_tasks": [
     {
@@ -955,7 +955,7 @@
      "date": "2026-12-18",
      "label": "18 Dec",
      "completed": 2,
-     "planned": 2
+     "planned": 20
     }
    ]
   },
@@ -964,15 +964,15 @@
    "name": "Pratim Rath",
    "yesterday": {
     "completed": 0,
-    "planned": 0,
+    "planned": 29,
     "carried_in": 29,
-    "carried_out": 0,
+    "carried_out": 29,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": null
+    "pct": 0
    },
    "done_tasks": [],
    "last7": [
@@ -1016,7 +1016,7 @@
      "date": "2026-12-18",
      "label": "18 Dec",
      "completed": 0,
-     "planned": 0
+     "planned": 29
     }
    ]
   },
@@ -1025,15 +1025,15 @@
    "name": "Rahul Paul",
    "yesterday": {
     "completed": 0,
-    "planned": 0,
+    "planned": 45,
     "carried_in": 45,
-    "carried_out": 0,
+    "carried_out": 45,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": null
+    "pct": 0
    },
    "done_tasks": [],
    "last7": [
@@ -1077,7 +1077,7 @@
      "date": "2026-12-18",
      "label": "18 Dec",
      "completed": 0,
-     "planned": 0
+     "planned": 45
     }
    ]
   },
@@ -1086,15 +1086,15 @@
    "name": "Srijan Banerjee",
    "yesterday": {
     "completed": 0,
-    "planned": 0,
+    "planned": 37,
     "carried_in": 37,
-    "carried_out": 0,
+    "carried_out": 37,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": null
+    "pct": 0
    },
    "done_tasks": [],
    "last7": [
@@ -1138,7 +1138,7 @@
      "date": "2026-12-18",
      "label": "18 Dec",
      "completed": 0,
-     "planned": 0
+     "planned": 37
     }
    ]
   }
