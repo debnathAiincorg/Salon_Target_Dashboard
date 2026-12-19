@@ -1,6 +1,6 @@
 {
- "last_updated": "19 December 2026, 5:00 PM IST",
- "checked_at": "2026-12-19T11:30:26Z",
+ "last_updated": "19 December 2026, 6:00 PM IST",
+ "checked_at": "2026-12-19T12:30:18Z",
  "today": "2026-12-19",
  "yesterday": "2026-12-18",
  "group": {
@@ -348,10 +348,10 @@
     "carried_in": 1130,
     "carried_out": 1130,
     "backlog_to_sprint": 0,
-    "to_other_sprint": 64,
+    "to_other_sprint": 66,
     "prev_sprint_incomplete": 461,
     "moved_same_sprint": 23,
-    "moved_other_sprint": 40,
+    "moved_other_sprint": 42,
     "pct": 4
    },
    {
@@ -379,7 +379,7 @@
     "to_other_sprint": 13,
     "prev_sprint_incomplete": 107,
     "moved_same_sprint": 84,
-    "moved_other_sprint": 57,
+    "moved_other_sprint": 59,
     "pct": 12
    },
    {
@@ -431,10 +431,10 @@
    "carried_in": 3944,
    "carried_out": 3944,
    "backlog_to_sprint": 0,
-   "to_other_sprint": 79,
+   "to_other_sprint": 81,
    "prev_sprint_incomplete": 1936,
    "moved_same_sprint": 135,
-   "moved_other_sprint": 125,
+   "moved_other_sprint": 129,
    "pct": 3
   }
  },
