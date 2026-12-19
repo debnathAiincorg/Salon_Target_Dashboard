@@ -1,6 +1,6 @@
 {
- "last_updated": "19 December 2026, 10:00 AM IST",
- "checked_at": "2026-12-19T05:30:17Z",
+ "last_updated": "19 December 2026, 12:00 PM IST",
+ "checked_at": "2026-12-19T06:30:20Z",
  "today": "2026-12-19",
  "yesterday": "2026-12-18",
  "group": {
@@ -343,15 +343,15 @@
    {
     "id": "4",
     "name": "Debrup Mondal",
-    "completed": 47,
-    "planned": 1177,
+    "completed": 48,
+    "planned": 1178,
     "carried_in": 1130,
     "carried_out": 1130,
     "backlog_to_sprint": 0,
-    "to_other_sprint": 59,
+    "to_other_sprint": 63,
     "prev_sprint_incomplete": 461,
-    "moved_same_sprint": 19,
-    "moved_other_sprint": 30,
+    "moved_same_sprint": 21,
+    "moved_other_sprint": 36,
     "pct": 4
    },
    {
@@ -426,15 +426,15 @@
    }
   ],
   "team": {
-   "completed": 135,
-   "planned": 4079,
+   "completed": 136,
+   "planned": 4080,
    "carried_in": 3944,
    "carried_out": 3944,
    "backlog_to_sprint": 0,
-   "to_other_sprint": 74,
+   "to_other_sprint": 78,
    "prev_sprint_incomplete": 1936,
-   "moved_same_sprint": 125,
-   "moved_other_sprint": 108,
+   "moved_same_sprint": 127,
+   "moved_other_sprint": 114,
    "pct": 3
   }
  },
