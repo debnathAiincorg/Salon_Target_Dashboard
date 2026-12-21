@@ -1,5 +1,5 @@
 {
-  "last_updated": "12 December 2026, 3:01 PM IST",
+  "last_updated": "21 December 2026, 1:00 PM IST",
   "source": "Tanishq (tanishq.co.in gold rate page)",
   "unit": "INR per gram",
   "chart_days": 31,
@@ -381,6 +381,13 @@
       "22k": 11915.0,
       "24k": 12998.0,
       "18k": 9749.0
+    },
+    {
+      "date": "2026-12-21",
+      "22k": 11735.0,
+      "source": "https://www.goodreturns.in/news/gold-price-today-december-21-24k-22k-18k-gold-rates-at-tanishq-ibja-joyalukkas-grt-malabar-kalyan-1555477.html",
+      "24k": 12802.0,
+      "18k": 9601.0
     }
   ],
   "articles_read": [
@@ -389,6 +396,7 @@
     "https://www.goodreturns.in/news/22-carat-gold-rate-today-23-10-2026-drops-rs-17-500-at-tanishq-ibja-joyalukkas-malabar-before-diwali-1543039.html",
     "https://www.goodreturns.in/news/dhanteras-gold-making-charges-2026-tanishq-vs-malabar-bhima-senco-caratlane-diwali-gold-discounts-1545545.html",
     "https://www.goodreturns.in/news/gold-price-falls-rs-47000-today-november-20-24k-22k-18k-gold-rates-tanishq-ibja-joyalukkas-malabar-1548461.html",
+    "https://www.goodreturns.in/news/gold-price-today-december-21-24k-22k-18k-gold-rates-at-tanishq-ibja-joyalukkas-grt-malabar-kalyan-1555477.html",
     "https://www.goodreturns.in/news/gold-rate-today-26-november-find-out-24k-22k-18k-gold-prices-tanishq-ibja-joyalukkas-malabar-kalyan-1549755.html",
     "https://www.goodreturns.in/news/gold-rate-today-3-12-2026-find-out-24k-22k-18k-gold-prices-at-tanishq-ibja-joyalukkas-malabar-kalyan-1551151.html",
     "https://www.goodreturns.in/news/gold-rate-today-december-17-check-24k-22k-18k-gold-prices-at-tanishq-ibja-joyalukkas-malabar-kalyan-1554643.html",
