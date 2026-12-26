@@ -1,151 +1,151 @@
 {
- "last_updated": "26 December 2026, 11:44 PM IST",
- "checked_at": "2026-12-26T18:14:45Z",
- "today": "2026-12-26",
- "yesterday": "2026-12-25",
+ "last_updated": "27 December 2026, 12:00 AM IST",
+ "checked_at": "2026-12-26T18:30:40Z",
+ "today": "2026-12-27",
+ "yesterday": "2026-12-26",
  "group": {
-  "label": "Yesterday (25 Dec)",
-  "start": "2026-12-25",
-  "end": "2026-12-25",
+  "label": "Yesterday (26 Dec)",
+  "start": "2026-12-26",
+  "end": "2026-12-26",
   "rows": [
    {
     "id": "2",
     "name": "Anurima Nath",
     "completed": 0,
-    "planned": 9,
+    "planned": 0,
     "carried_in": 9,
-    "carried_out": 9,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 0,
+    "prev_sprint_incomplete": 21,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    {
     "id": "3",
     "name": "Atreyee Majumder",
-    "completed": 0,
-    "planned": 29,
+    "completed": 1,
+    "planned": 1,
     "carried_in": 29,
-    "carried_out": 29,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 0,
+    "prev_sprint_incomplete": 89,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": 100
    },
    {
     "id": "1",
     "name": "Debnath Paul",
-    "completed": 0,
-    "planned": 83,
+    "completed": 35,
+    "planned": 35,
     "carried_in": 83,
-    "carried_out": 83,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 0,
+    "prev_sprint_incomplete": 164,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": 100
    },
    {
     "id": "4",
     "name": "Debrup Mondal",
-    "completed": 1,
-    "planned": 136,
-    "carried_in": 142,
-    "carried_out": 135,
+    "completed": 31,
+    "planned": 31,
+    "carried_in": 135,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
-    "to_other_sprint": 39,
-    "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 0,
-    "moved_other_sprint": 17,
-    "pct": 1
+    "to_other_sprint": 4,
+    "prev_sprint_incomplete": 283,
+    "moved_same_sprint": 4,
+    "moved_other_sprint": 0,
+    "pct": 100
    },
    {
     "id": "5",
     "name": "Madhuparna Naskar",
     "completed": 0,
-    "planned": 39,
+    "planned": 0,
     "carried_in": 39,
-    "carried_out": 39,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 0,
+    "prev_sprint_incomplete": 67,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    {
     "id": "6",
     "name": "Pradip Ray",
-    "completed": 0,
-    "planned": 14,
-    "carried_in": 9,
-    "carried_out": 14,
+    "completed": 2,
+    "planned": 2,
+    "carried_in": 14,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 0,
+    "prev_sprint_incomplete": 74,
+    "moved_same_sprint": 6,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": 100
    },
    {
     "id": "7",
     "name": "Pratim Rath",
     "completed": 0,
-    "planned": 29,
+    "planned": 0,
     "carried_in": 29,
-    "carried_out": 29,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 0,
+    "prev_sprint_incomplete": 104,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    {
     "id": "9",
     "name": "Rahul Paul",
     "completed": 0,
-    "planned": 45,
+    "planned": 0,
     "carried_in": 45,
-    "carried_out": 45,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 0,
+    "prev_sprint_incomplete": 147,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    {
     "id": "8",
     "name": "Srijan Banerjee",
     "completed": 0,
-    "planned": 37,
+    "planned": 0,
     "carried_in": 37,
-    "carried_out": 37,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 0,
+    "prev_sprint_incomplete": 100,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    }
   ],
   "team": {
-   "completed": 1,
-   "planned": 421,
-   "carried_in": 422,
-   "carried_out": 420,
+   "completed": 69,
+   "planned": 69,
+   "carried_in": 420,
+   "carried_out": 0,
    "backlog_to_sprint": 0,
-   "to_other_sprint": 39,
-   "prev_sprint_incomplete": 0,
-   "moved_same_sprint": 0,
-   "moved_other_sprint": 17,
-   "pct": 0
+   "to_other_sprint": 4,
+   "prev_sprint_incomplete": 1049,
+   "moved_same_sprint": 10,
+   "moved_other_sprint": 0,
+   "pct": 100
   }
  },
  "week": {
@@ -296,7 +296,7 @@
  "month": {
   "label": "December 2026 so far",
   "start": "2026-12-01",
-  "end": "2026-12-26",
+  "end": "2026-12-27",
   "rows": [
    {
     "id": "2",
@@ -589,24 +589,18 @@
    "name": "Anurima Nath",
    "yesterday": {
     "completed": 0,
-    "planned": 9,
+    "planned": 0,
     "carried_in": 9,
-    "carried_out": 9,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 0,
+    "prev_sprint_incomplete": 21,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    "done_tasks": [],
    "last7": [
-    {
-     "date": "2026-12-19",
-     "label": "19 Dec",
-     "completed": 0,
-     "planned": 9
-    },
     {
      "date": "2026-12-20",
      "label": "20 Dec",
@@ -642,6 +636,12 @@
      "label": "25 Dec",
      "completed": 0,
      "planned": 9
+    },
+    {
+     "date": "2026-12-26",
+     "label": "26 Dec",
+     "completed": 0,
+     "planned": 0
     }
    ]
   },
@@ -649,25 +649,24 @@
    "id": "3",
    "name": "Atreyee Majumder",
    "yesterday": {
-    "completed": 0,
-    "planned": 29,
+    "completed": 1,
+    "planned": 1,
     "carried_in": 29,
-    "carried_out": 29,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 0,
+    "prev_sprint_incomplete": 89,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": 100
    },
-   "done_tasks": [],
-   "last7": [
+   "done_tasks": [
     {
-     "date": "2026-12-19",
-     "label": "19 Dec",
-     "completed": 0,
-     "planned": 29
-    },
+     "key": "AD-9605",
+     "title": "Year picker in sprint"
+    }
+   ],
+   "last7": [
     {
      "date": "2026-12-20",
      "label": "20 Dec",
@@ -703,6 +702,12 @@
      "label": "25 Dec",
      "completed": 0,
      "planned": 29
+    },
+    {
+     "date": "2026-12-26",
+     "label": "26 Dec",
+     "completed": 1,
+     "planned": 1
     }
    ]
   },
@@ -710,25 +715,160 @@
    "id": "1",
    "name": "Debnath Paul",
    "yesterday": {
-    "completed": 0,
-    "planned": 83,
+    "completed": 35,
+    "planned": 35,
     "carried_in": 83,
-    "carried_out": 83,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 0,
+    "prev_sprint_incomplete": 164,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": 100
    },
-   "done_tasks": [],
-   "last7": [
+   "done_tasks": [
     {
-     "date": "2026-12-19",
-     "label": "19 Dec",
-     "completed": 0,
-     "planned": 84
+     "key": "AD-10081",
+     "title": "FD for move to following day."
     },
+    {
+     "key": "AD-10108",
+     "title": "MSP, move to next sprint, key binding."
+    },
+    {
+     "key": "AD-10089",
+     "title": "SE for select and also make subtask above sprint even before assign to."
+    },
+    {
+     "key": "AD-10179",
+     "title": "C for selecting the top in the same column. Double C for selecting current day top. Triple C for moving to current day top."
+    },
+    {
+     "key": "AD-10214",
+     "title": "b for selecting buttom task"
+    },
+    {
+     "key": "AD-10180",
+     "title": "MK, make new subtask shortcut, should also work in the new task, new task box."
+    },
+    {
+     "key": "AD-10122",
+     "title": "Inside the New Task box, under Schedule submenu, spacebar should be used."
+    },
+    {
+     "key": "AD-10084",
+     "title": "MK, and SP should work in new task box keyboard shortcuts."
+    },
+    {
+     "key": "AD-10181",
+     "title": "In new task box, NT for Creating a new task, and Escape button should work. And when creating a new task if a previous subtask is already selected, then it should not show when creating a new task within a new task box. Subtasks should not show if it is already selected."
+    },
+    {
+     "key": "AD-10201",
+     "title": "In parent task selection, press Enter to Select and proceed with the top choice."
+    },
+    {
+     "key": "AD-10116",
+     "title": "Drop-down menu for sprint instead of calendar, but also options for year and month (drop-downs)."
+    },
+    {
+     "key": "AD-10082",
+     "title": "Calendar in schedule menu."
+    },
+    {
+     "key": "AD-10125",
+     "title": "In a task edit box, it should also show the Make Subtask option and other related options."
+    },
+    {
+     "key": "AD-10155",
+     "title": "Right-click menu option from mobile"
+    },
+    {
+     "key": "AD-10158",
+     "title": "Send duplicate to"
+    },
+    {
+     "key": "AD-10200",
+     "title": "Send duplicate to should have checkbox and search box for multiple parent task options."
+    },
+    {
+     "key": "AD-10136",
+     "title": "In the Edit, Undo menu of a task, the Schedule option isn't showing."
+    },
+    {
+     "key": "AD-10094",
+     "title": "In Move to New Sub-task menu, only my recent tasks should be shown, not others."
+    },
+    {
+     "key": "AD-10182",
+     "title": "If cursor is in the search box, Escape should work."
+    },
+    {
+     "key": "AD-10203",
+     "title": "Multi-selection should be scrollable."
+    },
+    {
+     "key": "AD-10198",
+     "title": "Inside a task box, undo button should work on the subtasks. Not the last subtask, not on the previous tasks. Also group the keyboard shortcuts properly in the keyboard shortcuts page."
+    },
+    {
+     "key": "AD-10196",
+     "title": "blo not needed for sub task"
+    },
+    {
+     "key": "AD-10074",
+     "title": "Pending tasks from previous day should always be added on top, but from previous sprints should always be at the bottom."
+    },
+    {
+     "key": "AD-10137",
+     "title": "Tasks from previous sprints should only come at the bottom."
+    },
+    {
+     "key": "AD-9959",
+     "title": "In FDE, products should be before services."
+    },
+    {
+     "key": "AD-9651",
+     "title": "automated brand guideline and all other respective document should be updated Once I approve any design"
+    },
+    {
+     "key": "AD-9476",
+     "title": "Every Saturday Debnath brand guidelines update whenever there is any change in brand designs"
+    },
+    {
+     "key": "AD-10183",
+     "title": "Future sprints getting moved to backlog."
+    },
+    {
+     "key": "AD-10218",
+     "title": "bkl remove all previous bkl is coming at the current day at the buttom after sprint end"
+    },
+    {
+     "key": "AD-10222",
+     "title": "side bar all option move to the menu"
+    },
+    {
+     "key": "AD-10220",
+     "title": "blocked complete dashboard in pri"
+    },
+    {
+     "key": "AD-10219",
+     "title": "daly recuring task compleated dashboard"
+    },
+    {
+     "key": "AD-10050",
+     "title": "fde  tracking demo"
+    },
+    {
+     "key": "AD-9518",
+     "title": "mobile app development in services"
+    },
+    {
+     "key": "AD-9569",
+     "title": "Fluidic transitions and animations for app"
+    }
+   ],
+   "last7": [
     {
      "date": "2026-12-20",
      "label": "20 Dec",
@@ -764,6 +904,12 @@
      "label": "25 Dec",
      "completed": 0,
      "planned": 83
+    },
+    {
+     "date": "2026-12-26",
+     "label": "26 Dec",
+     "completed": 35,
+     "planned": 35
     }
    ]
   },
@@ -771,30 +917,144 @@
    "id": "4",
    "name": "Debrup Mondal",
    "yesterday": {
-    "completed": 1,
-    "planned": 136,
-    "carried_in": 142,
-    "carried_out": 135,
+    "completed": 31,
+    "planned": 31,
+    "carried_in": 135,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
-    "to_other_sprint": 39,
-    "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 0,
-    "moved_other_sprint": 17,
-    "pct": 1
+    "to_other_sprint": 4,
+    "prev_sprint_incomplete": 283,
+    "moved_same_sprint": 4,
+    "moved_other_sprint": 0,
+    "pct": 100
    },
    "done_tasks": [
     {
-     "key": "AD-10259",
-     "title": "I'm doing this PhD and doctorate on advanced AI security, context management, and observability."
+     "key": "AD-10311",
+     "title": "New task box: the title accepts only a few characters. Make it as long as possible"
+    },
+    {
+     "key": "AD-10312",
+     "title": "New task box: move Make sub-task up, just below the title"
+    },
+    {
+     "key": "AD-10319",
+     "title": "Weekly sales bars coloured by amount: red, yellow, green, purple"
+    },
+    {
+     "key": "AD-10318",
+     "title": "After a move to another sprint or parent task, select the next card"
+    },
+    {
+     "key": "AD-10317",
+     "title": "Search boxes: arrow keys go through the found tasks, Tab goes on to the other parts"
+    },
+    {
+     "key": "AD-10316",
+     "title": "B O: take me to my Board"
+    },
+    {
+     "key": "AD-10310",
+     "title": "In the Move Task menu, the first suggestion task should be auto-selected by default."
+    },
+    {
+     "key": "AD-10308",
+     "title": "In Move to a Parent Task box, in the search box, when we are creating a new parent task, if no option is shown"
+    },
+    {
+     "key": "AD-10305",
+     "title": "Tooltip and ms"
+    },
+    {
+     "key": "AD-10304",
+     "title": "When we click on the, or we want to change the sprint of any task through right-click or pressing SP. In the menu on the top, now it's first shown on the left side as year and then the month. Interchange both of them. First it should The dropdown menu should be of month and then the year. After that, from current After that, after both the dropdown menus, all the available sprints should be listed as per the space available in the sub, in the menu. From current till whatever it can fit. Currently, when I press SP to change the sprint, I am not able to use the Tab button. Make sure that we ar"
+    },
+    {
+     "key": "AD-10306",
+     "title": "New parent tasks, if created from another parent task, should appear just after the current task."
+    },
+    {
+     "key": "AD-10320",
+     "title": "A start date typed into a new task must stay, and the task goes into that week's sprint"
+    },
+    {
+     "key": "AD-10289",
+     "title": "You should be able to create a new parent task inside the Make Sub-task option in a new task box."
+    },
+    {
+     "key": "AD-10301",
+     "title": "Friday night and Saturday early morning, full blank."
+    },
+    {
+     "key": "AD-10290",
+     "title": "When I press Escape from the search box, it should move out and select the available top left task."
+    },
+    {
+     "key": "AD-10204",
+     "title": "You cannot delete a task if there are subtasks in future schedules or future sprints. Very important."
+    },
+    {
+     "key": "AD-10282",
+     "title": "Automatically select the next task if any task is moved to another task. Also, Ctrl+1, Ctrl+2, Ctrl+3 shortcuts need to be configured properly."
+    },
+    {
+     "key": "AD-9315",
+     "title": "Voice selection for PRI"
+    },
+    {
+     "key": "AD-10322",
+     "title": "Esc in a window also leaves the page under it"
+    },
+    {
+     "key": "AD-9460",
+     "title": "Individual backlog Transfers and completion"
+    },
+    {
+     "key": "AD-9461",
+     "title": "Individual In progress Transfers and completion"
+    },
+    {
+     "key": "AD-9462",
+     "title": "Total Task Completion"
+    },
+    {
+     "key": "AD-9466",
+     "title": "Backlog postponement"
+    },
+    {
+     "key": "AD-9467",
+     "title": "Inprogress postponement"
+    },
+    {
+     "key": "AD-9468",
+     "title": "Myday postponement"
+    },
+    {
+     "key": "AD-9469",
+     "title": "Blocked postponement"
+    },
+    {
+     "key": "AD-9470",
+     "title": "Approval postponement"
+    },
+    {
+     "key": "AD-9471",
+     "title": "Approval delay"
+    },
+    {
+     "key": "AD-9472",
+     "title": "Blocked delay"
+    },
+    {
+     "key": "AD-9422",
+     "title": "Pri completion analysis dashboard | Daily reports, sprint reports | Automated daily, weekly, monthly, and yearly tasks schedule | weekly keyboard assesment"
+    },
+    {
+     "key": "AD-10323",
+     "title": "Finished or set-aside recurring tasks are counted as left unfinished every night"
     }
    ],
    "last7": [
-    {
-     "date": "2026-12-19",
-     "label": "19 Dec",
-     "completed": 1,
-     "planned": 115
-    },
     {
      "date": "2026-12-20",
      "label": "20 Dec",
@@ -830,6 +1090,12 @@
      "label": "25 Dec",
      "completed": 1,
      "planned": 136
+    },
+    {
+     "date": "2026-12-26",
+     "label": "26 Dec",
+     "completed": 31,
+     "planned": 31
     }
    ]
   },
@@ -838,24 +1104,18 @@
    "name": "Madhuparna Naskar",
    "yesterday": {
     "completed": 0,
-    "planned": 39,
+    "planned": 0,
     "carried_in": 39,
-    "carried_out": 39,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 0,
+    "prev_sprint_incomplete": 67,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    "done_tasks": [],
    "last7": [
-    {
-     "date": "2026-12-19",
-     "label": "19 Dec",
-     "completed": 0,
-     "planned": 39
-    },
     {
      "date": "2026-12-20",
      "label": "20 Dec",
@@ -891,6 +1151,12 @@
      "label": "25 Dec",
      "completed": 0,
      "planned": 39
+    },
+    {
+     "date": "2026-12-26",
+     "label": "26 Dec",
+     "completed": 0,
+     "planned": 0
     }
    ]
   },
@@ -898,25 +1164,28 @@
    "id": "6",
    "name": "Pradip Ray",
    "yesterday": {
-    "completed": 0,
-    "planned": 14,
-    "carried_in": 9,
-    "carried_out": 14,
+    "completed": 2,
+    "planned": 2,
+    "carried_in": 14,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 0,
-    "moved_same_sprint": 0,
+    "prev_sprint_incomplete": 74,
+    "moved_same_sprint": 6,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": 100
    },
-   "done_tasks": [],
-   "last7": [
+   "done_tasks": [
     {
-     "date": "2026-12-19",
-     "label": "19 Dec",
-     "completed": 1,
-     "planned": 18
+     "key": "AD-7616",
+     "title": "Loud Typing"
     },
+    {
+     "key": "AD-10273",
+     "title": "o2 wooden door fixing"
+    }
+   ],
+   "last7": [
     {
      "date": "2026-12-20",
      "label": "20 Dec",
@@ -952,6 +1221,12 @@
      "label": "25 Dec",
      "completed": 0,
      "planned": 14
+    },
+    {
+     "date": "2026-12-26",
+     "label": "26 Dec",
+     "completed": 2,
+     "planned": 2
     }
    ]
   },
@@ -960,24 +1235,18 @@
    "name": "Pratim Rath",
    "yesterday": {
     "completed": 0,
-    "planned": 29,
+    "planned": 0,
     "carried_in": 29,
-    "carried_out": 29,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 0,
+    "prev_sprint_incomplete": 104,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    "done_tasks": [],
    "last7": [
-    {
-     "date": "2026-12-19",
-     "label": "19 Dec",
-     "completed": 0,
-     "planned": 29
-    },
     {
      "date": "2026-12-20",
      "label": "20 Dec",
@@ -1013,6 +1282,12 @@
      "label": "25 Dec",
      "completed": 0,
      "planned": 29
+    },
+    {
+     "date": "2026-12-26",
+     "label": "26 Dec",
+     "completed": 0,
+     "planned": 0
     }
    ]
   },
@@ -1021,24 +1296,18 @@
    "name": "Rahul Paul",
    "yesterday": {
     "completed": 0,
-    "planned": 45,
+    "planned": 0,
     "carried_in": 45,
-    "carried_out": 45,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 0,
+    "prev_sprint_incomplete": 147,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    "done_tasks": [],
    "last7": [
-    {
-     "date": "2026-12-19",
-     "label": "19 Dec",
-     "completed": 0,
-     "planned": 45
-    },
     {
      "date": "2026-12-20",
      "label": "20 Dec",
@@ -1074,6 +1343,12 @@
      "label": "25 Dec",
      "completed": 0,
      "planned": 45
+    },
+    {
+     "date": "2026-12-26",
+     "label": "26 Dec",
+     "completed": 0,
+     "planned": 0
     }
    ]
   },
@@ -1082,24 +1357,18 @@
    "name": "Srijan Banerjee",
    "yesterday": {
     "completed": 0,
-    "planned": 37,
+    "planned": 0,
     "carried_in": 37,
-    "carried_out": 37,
+    "carried_out": 0,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
-    "prev_sprint_incomplete": 0,
+    "prev_sprint_incomplete": 100,
     "moved_same_sprint": 0,
     "moved_other_sprint": 0,
-    "pct": 0
+    "pct": null
    },
    "done_tasks": [],
    "last7": [
-    {
-     "date": "2026-12-19",
-     "label": "19 Dec",
-     "completed": 0,
-     "planned": 37
-    },
     {
      "date": "2026-12-20",
      "label": "20 Dec",
@@ -1135,6 +1404,12 @@
      "label": "25 Dec",
      "completed": 0,
      "planned": 37
+    },
+    {
+     "date": "2026-12-26",
+     "label": "26 Dec",
+     "completed": 0,
+     "planned": 0
     }
    ]
   }
