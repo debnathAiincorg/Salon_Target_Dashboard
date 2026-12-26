@@ -1,6 +1,6 @@
 {
- "last_updated": "26 December 2026, 10:00 PM IST",
- "checked_at": "2026-12-26T16:30:19Z",
+ "last_updated": "26 December 2026, 11:00 PM IST",
+ "checked_at": "2026-12-26T17:30:20Z",
  "today": "2026-12-26",
  "yesterday": "2026-12-25",
  "group": {
@@ -82,9 +82,9 @@
     "id": "6",
     "name": "Pradip Ray",
     "completed": 0,
-    "planned": 15,
-    "carried_in": 11,
-    "carried_out": 15,
+    "planned": 14,
+    "carried_in": 9,
+    "carried_out": 14,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
@@ -137,9 +137,9 @@
   ],
   "team": {
    "completed": 1,
-   "planned": 422,
-   "carried_in": 424,
-   "carried_out": 421,
+   "planned": 421,
+   "carried_in": 422,
+   "carried_out": 420,
    "backlog_to_sprint": 0,
    "to_other_sprint": 39,
    "prev_sprint_incomplete": 0,
@@ -227,9 +227,9 @@
     "id": "6",
     "name": "Pradip Ray",
     "completed": 15,
-    "planned": 152,
-    "carried_in": 141,
-    "carried_out": 137,
+    "planned": 143,
+    "carried_in": 133,
+    "carried_out": 128,
     "backlog_to_sprint": 0,
     "to_other_sprint": 3,
     "prev_sprint_incomplete": 62,
@@ -282,9 +282,9 @@
   ],
   "team": {
    "completed": 16,
-   "planned": 2887,
-   "carried_in": 2846,
-   "carried_out": 2871,
+   "planned": 2878,
+   "carried_in": 2838,
+   "carried_out": 2862,
    "backlog_to_sprint": 0,
    "to_other_sprint": 10,
    "prev_sprint_incomplete": 984,
@@ -329,8 +329,8 @@
    {
     "id": "1",
     "name": "Debnath Paul",
-    "completed": 87,
-    "planned": 1387,
+    "completed": 88,
+    "planned": 1388,
     "carried_in": 1300,
     "carried_out": 1300,
     "backlog_to_sprint": 0,
@@ -343,8 +343,8 @@
    {
     "id": "4",
     "name": "Debrup Mondal",
-    "completed": 79,
-    "planned": 2071,
+    "completed": 80,
+    "planned": 2072,
     "carried_in": 1992,
     "carried_out": 1992,
     "backlog_to_sprint": 0,
@@ -372,15 +372,15 @@
     "id": "6",
     "name": "Pradip Ray",
     "completed": 68,
-    "planned": 409,
-    "carried_in": 341,
-    "carried_out": 341,
+    "planned": 388,
+    "carried_in": 320,
+    "carried_out": 320,
     "backlog_to_sprint": 0,
     "to_other_sprint": 21,
     "prev_sprint_incomplete": 175,
     "moved_same_sprint": 114,
     "moved_other_sprint": 72,
-    "pct": 17
+    "pct": 18
    },
    {
     "id": "7",
@@ -426,10 +426,10 @@
    }
   ],
   "team": {
-   "completed": 238,
-   "planned": 7070,
-   "carried_in": 6832,
-   "carried_out": 6832,
+   "completed": 240,
+   "planned": 7051,
+   "carried_in": 6811,
+   "carried_out": 6811,
    "backlog_to_sprint": 0,
    "to_other_sprint": 134,
    "prev_sprint_incomplete": 2974,
@@ -517,15 +517,15 @@
     "id": "6",
     "name": "Pradip Ray",
     "completed": 10,
-    "planned": 99,
-    "carried_in": 95,
-    "carried_out": 89,
+    "planned": 91,
+    "carried_in": 87,
+    "carried_out": 81,
     "backlog_to_sprint": 0,
     "to_other_sprint": 8,
     "prev_sprint_incomplete": 0,
     "moved_same_sprint": 28,
     "moved_other_sprint": 17,
-    "pct": 10
+    "pct": 11
    },
    {
     "id": "7",
@@ -572,9 +572,9 @@
   ],
   "team": {
    "completed": 11,
-   "planned": 2090,
-   "carried_in": 2063,
-   "carried_out": 2079,
+   "planned": 2082,
+   "carried_in": 2055,
+   "carried_out": 2071,
    "backlog_to_sprint": 0,
    "to_other_sprint": 49,
    "prev_sprint_incomplete": 0,
@@ -899,9 +899,9 @@
    "name": "Pradip Ray",
    "yesterday": {
     "completed": 0,
-    "planned": 15,
-    "carried_in": 11,
-    "carried_out": 15,
+    "planned": 14,
+    "carried_in": 9,
+    "carried_out": 14,
     "backlog_to_sprint": 0,
     "to_other_sprint": 0,
     "prev_sprint_incomplete": 0,
@@ -915,43 +915,43 @@
      "date": "2026-12-19",
      "label": "19 Dec",
      "completed": 1,
-     "planned": 19
+     "planned": 18
     },
     {
      "date": "2026-12-20",
      "label": "20 Dec",
      "completed": 0,
-     "planned": 21
+     "planned": 20
     },
     {
      "date": "2026-12-21",
      "label": "21 Dec",
      "completed": 1,
-     "planned": 18
+     "planned": 16
     },
     {
      "date": "2026-12-22",
      "label": "22 Dec",
      "completed": 0,
-     "planned": 31
+     "planned": 30
     },
     {
      "date": "2026-12-23",
      "label": "23 Dec",
      "completed": 5,
-     "planned": 20
+     "planned": 18
     },
     {
      "date": "2026-12-24",
      "label": "24 Dec",
      "completed": 4,
-     "planned": 15
+     "planned": 13
     },
     {
      "date": "2026-12-25",
      "label": "25 Dec",
      "completed": 0,
-     "planned": 15
+     "planned": 14
     }
    ]
   },
