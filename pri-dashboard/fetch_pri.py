@@ -12,7 +12,6 @@ Run:  python fetch_pri.py
 """
 import json
 import os
-import subprocess
 import sys
 import time
 from datetime import date, datetime, timedelta, timezone
@@ -156,17 +155,5 @@ def main():
           f"{data['group']['team']['completed']} tasks completed of {data['group']['team']['planned']} planned.")
 
 
-def send_to_pri():
-    """Sends the whole dashboard to PRI's office screen. For now this job does it, because it is the one with PRI's
-    token. Whatever goes wrong here, the numbers saved above stay saved."""
-    if not os.environ.get("PRI_API_TOKEN"):
-        return
-    time.sleep(90)  # the Salon, Claude API and Gold jobs started together with this one: take in what they saved
-    subprocess.run(["git", "pull", "--quiet", "--rebase", "--autostash", "origin", "main"], cwd=HERE)
-    if subprocess.run([sys.executable, str(HERE.parent / "publish screen.py")]).returncode:
-        print("::warning::The dashboard was not sent to PRI's office screen.")
-
-
 if __name__ == "__main__":
     main()
-    send_to_pri()

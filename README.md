@@ -2,6 +2,19 @@
 
 A full-stack sales dashboard that reads live data from SharePoint via Microsoft Graph API, computes business KPI metrics (weekly sales, targets, monthly totals), and displays them with an interactive bar chart.
 
+## Where it is shown
+
+The dashboard is at **https://pri.aiincorg.com/screen/**. PRI shows it to its managers and admins, who sign in with
+their PRI account, and to the office's monitors.
+
+**To put it on a monitor:** in PRI, open Admin → Integrations → Office screens, add the monitor, and open its link on
+that monitor. The link works once, and the monitor then stays set up. "Turn off" in the same place stops it.
+
+**To change a page:** merge the change into `main`. The workflow sends a changed `.html` page to PRI within a minute or
+two, and open screens reload by themselves within 5 minutes.
+
+**Keep this repository private.** It holds the data files too, not only the pages.
+
 ## Project Structure
 
 `daily-dashboard.html` shows everything in one full-screen rotation (10 seconds per page):
@@ -18,7 +31,7 @@ completed and planned, completion %, work left from the previous day or sprint, 
 another sprint), backlog tasks moved into the running sprint and tasks moved to other sprints. Group = yesterday,
 everyone; Individual = one employee per visit (yesterday's completed tasks and the last 7 days); Week = last full
 week; Sprint = the last closed sprint; Month = this month so far. Day and sprint moves are counted from 9 Dec 2026,
-when PRI started recording them. **The data file is public like the rest of this site.**
+when PRI started recording them.
 
 ```
 Salon_Target_Dashboard/
@@ -26,24 +39,26 @@ Salon_Target_Dashboard/
 ├── sharepoint_excel.py            Salon: fetches Daily_Invoice.xlsx from SharePoint, parses it into daily totals
 ├── fetch_daily_data.py            Salon: daily/weekly metrics -> daily-dashboard-data.json
 ├── fetch_monthly_data.py          Salon: month-by-month totals -> monthly-dashboard-data.json
-├── requirements.txt               Salon Python dependencies (used by GitHub Actions)
+├── publish screen.py              Sends the pages and data to PRI, which shows them at /screen/
+├── requirements.txt               Python dependencies of every script (used by GitHub Actions)
 ├── .env.example                   Example environment variable settings
 ├── claude-api-dashboard/          Claude API credit balance and usage (billing_dashboard.html, usage.html, monthly.html)
 ├── gold-asset-value-matching/     Gold Rate Trends: fetch_tanishq_rate.py -> gold-rate-data.json
 ├── pri-dashboard/                 PRI assessment: fetch_pri.py -> pri-data.json
 ├── .github/workflows/
-│   ├── update-dashboard.yml       Salon data      (repository dispatch "update-dashboard")
-│   ├── claude-api-dashboard.yml   Claude API cost (hourly, and repository dispatch "fetch-balance")
-│   ├── gold-rate.yml              Tanishq gold rate (Power Automate trigger, and daily at 10:30 IST)
-│   └── pri-dashboard.yml          PRI assessment (Power Automate trigger, and hourly)
+│   └── update-dashboard.yml       Reads every source and sends the result to PRI: hourly (Power Automate), with a backup every 6 hours
 └── docs/superpowers/
     ├── specs/2026-06-24-sales-dashboard-design.md
     └── plans/2026-06-24-sales-dashboard-implementation.md
 ```
 
-Each workflow commits only its own data files and pulls the others' commits before pushing,
-so they never clash. GitHub Pages publishes the whole `main` branch, so every data commit
-updates the live site by itself.
+The workflow reads every source, commits the data files that changed, and sends the pages and data to PRI.
+A source that can't be read doesn't hold back the others: its pages keep their last data and the run is marked
+as failed. It is one job because a private repository has a monthly allowance of run time, and this job runs about 840
+times a month.
+
+To send the dashboard, the job needs no key to PRI. GitHub confirms to PRI that the files come from the main branch of
+this repository (the workflow's permission `id-token: write`).
 
 ### GitHub secrets used by the workflows
 
@@ -51,7 +66,7 @@ updates the live site by itself.
 |---|---|
 | `AZURE_TENANT_ID`, `AZURE_CLIENT_ID`, `AZURE_CLIENT_SECRET` | Salon |
 | `SHAREPOINT_SHARE_LINK` | Salon |
-| `PRI_API_URL`, `PRI_API_TOKEN` | PRI pages: PRI's address (`https://pri.aiincorg.com`) and an API token of a PRI manager or admin (PRI → Profile → API tokens). |
+| `PRI_API_URL`, `PRI_API_TOKEN` | PRI pages. The address is `https://pri.aiincorg.com`, which is also where the dashboard is sent. The token is an API token of a PRI manager or admin (PRI → Profile → API tokens). |
 | `ANTHROPIC_ADMIN_KEY` | Claude API daily/monthly cost (an Admin API credential of the organization that owns the API credits; read-only Usage and Cost Analytics API). There is no API for the credit balance, so the Balance page shows an estimate: the balance in `claude-api-dashboard/balance_anchor.json` minus the API cost since then (update that file after buying credits). |
 
 Never commit `.env` files, `session_state.json` or the Claude browser profile folders;
