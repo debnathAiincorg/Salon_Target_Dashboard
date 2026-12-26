@@ -1072,6 +1072,11 @@
             try {
                 const url = `${dataUrl}?t=${Date.now()}`;
                 const response = await fetch(url, { cache: 'no-store' });
+                if (response.status === 401) {
+                    // In PRI: the sign-in ended, or an admin turned this monitor off. Loading the
+                    // page again shows PRI's sign-in page instead of the old numbers.
+                    location.reload();
+                }
                 if (!response.ok) {
                     throw new Error(`HTTP error! status: ${response.status}`);
                 }
