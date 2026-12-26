@@ -1,6 +1,6 @@
 {
- "last_updated": "26 December 2026, 9:00 AM IST",
- "checked_at": "2026-12-26T03:30:23Z",
+ "last_updated": "26 December 2026, 10:00 AM IST",
+ "checked_at": "2026-12-26T04:30:53Z",
  "today": "2026-12-26",
  "yesterday": "2026-12-25",
  "group": {
@@ -329,8 +329,8 @@
    {
     "id": "1",
     "name": "Debnath Paul",
-    "completed": 81,
-    "planned": 1381,
+    "completed": 83,
+    "planned": 1383,
     "carried_in": 1300,
     "carried_out": 1300,
     "backlog_to_sprint": 0,
@@ -351,7 +351,7 @@
     "to_other_sprint": 107,
     "prev_sprint_incomplete": 744,
     "moved_same_sprint": 24,
-    "moved_other_sprint": 69,
+    "moved_other_sprint": 70,
     "pct": 2
    },
    {
@@ -426,15 +426,15 @@
    }
   ],
   "team": {
-   "completed": 166,
-   "planned": 6998,
+   "completed": 168,
+   "planned": 7000,
    "carried_in": 6832,
    "carried_out": 6832,
    "backlog_to_sprint": 0,
    "to_other_sprint": 131,
    "prev_sprint_incomplete": 2989,
    "moved_same_sprint": 166,
-   "moved_other_sprint": 171,
+   "moved_other_sprint": 172,
    "pct": 2
   }
  },
