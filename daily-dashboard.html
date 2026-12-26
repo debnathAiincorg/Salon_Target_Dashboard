@@ -995,6 +995,13 @@
             if (amount < 3000) return ABOVE_TARGET_COLOR;
             return TOP_DAY_COLOR;
         }
+        // Weekly page bars: red below 10,000, yellow 10,000-14,999, green 15,000-19,999, purple from 20,000
+        function weeklyBarColor(amount) {
+            if (amount < 10000) return BELOW_TARGET_COLOR;
+            if (amount < 15000) return MID_DAY_COLOR;
+            if (amount < 20000) return ABOVE_TARGET_COLOR;
+            return TOP_DAY_COLOR;
+        }
         // Yearly page bars (one per month): red below 60,000, yellow 60,000-69,999, green from 70,000
         function monthlyBarColor(amount) {
             if (amount < 60000) return BELOW_TARGET_COLOR;
@@ -1337,6 +1344,7 @@
                 suggestedMax: target,
                 extraDatasets: target ? [referenceLine('Target', target, weeks.length)] : [],
                 secondLabels: target ? balances : null,
+                barColors: sales.map(weeklyBarColor),
             });
         }
 
